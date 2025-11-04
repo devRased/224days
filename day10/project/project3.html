@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glassmorphism Portfolio Cards</title>
+    <style>
+        :root {
+            --card-width: 250px;
+            --card-height: 350px;
+            --card-radius: 20px;
+            --primary-color: rgba(255, 255, 255, 0.1);
+            --secondary-color: rgba(255, 255, 255, 0.2);
+            --shadow-color: rgba(0, 0, 0, 0.15);
+            --transition-speed: 0.4s;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Poppins, sans-serif;
+            background: linear-gradient(135deg, #4f46e5, #6366f1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            flex-wrap: wrap;
+            gap: 30px;
+            padding: 20px;
+        }
+
+        .card {
+            width: var(--card-width);
+            height: var(--card-height);
+            border-radius: var(--card-radius);
+            background: var(--primary-color);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            box-shadow: 0 8px 32px var(--shadow-color);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 20px;
+            color: white;
+            text-align: center;
+            cursor: pointer;
+            transition: transform var(--transition-speed), box-shadow var(--transition-speed), background var(--transition-speed);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.15));
+            pointer-events: none;
+        }
+
+        .card img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: var(--card-radius);
+            z-index: 0;
+            mix-blend-mode: overlay;
+            filter: brightness(0.8);
+            transition: all var(--transition-speed);
+        }
+
+        .card h3,
+        .card p {
+            position: relative;
+            z-index: 1;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            background: var(--secondary-color);
+        }
+
+        .card:hover img {
+            filter: brightness(1);
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <img src="https://picsum.photos/300/300?random=11" alt="Project Image">
+        <h3>Project Alpha</h3>
+        <p>Glassmorphism Style</p>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/300/300?random=12" alt="Project Image">
+        <h3>Project Beta</h3>
+        <p>Semi-Transparent Card</p>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/300/300?random=13" alt="Project Image">
+        <h3>Project Gamma</h3>
+        <p>Backdrop Blur Effect</p>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/300/300?random=14" alt="Project Image">
+        <h3>Project Delta</h3>
+        <p>Hover Scale & Shadow</p>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/300/300?random=15" alt="Project Image">
+        <h3>Project Epsilon</h3>
+        <p>Modern UI Design</p>
+    </div>
+
+</body>
+
+</html>

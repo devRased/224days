@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Align Items Example</title>
+    <style>
+        body {
+            font-family: Poppins, sans-serif;
+            background: #f1f5f9;
+            padding: 40px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            /* keep them centered horizontally */
+            gap: 10px;
+            background: #e2e8f0;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            height: 200px;
+            border: 2px dashed #6366f1;
+        }
+
+        .item {
+            background: #6366f1;
+            color: white;
+            font-weight: 600;
+            text-align: center;
+            padding: 10px;
+            width: 100px;
+            border-radius: 8px;
+        }
+
+        .tall {
+            height: 120px;
+        }
+
+        .medium {
+            height: 80px;
+        }
+
+        .short {
+            height: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>align-items: stretch (default)</h2>
+    <div class="container" style="align-items: stretch;">
+        <div class="item short">A</div>
+        <div class="item medium">B</div>
+        <div class="item tall">C</div>
+    </div>
+
+    <h2>align-items: flex-start</h2>
+    <div class="container" style="align-items: flex-start;">
+        <div class="item short">A</div>
+        <div class="item medium">B</div>
+        <div class="item tall">C</div>
+    </div>
+
+    <h2>align-items: center</h2>
+    <div class="container" style="align-items: center;">
+        <div class="item short">A</div>
+        <div class="item medium">B</div>
+        <div class="item tall">C</div>
+    </div>
+
+    <h2>align-items: flex-end</h2>
+    <div class="container" style="align-items: flex-end;">
+        <div class="item short">A</div>
+        <div class="item medium">B</div>
+        <div class="item tall">C</div>
+    </div>
+
+    <h2>align-items: baseline</h2>
+    <div class="container" style="align-items: baseline;">
+        <div class="item short">A</div>
+        <div class="item medium">B</div>
+        <div class="item tall">C</div>
+    </div>
+
+</body>
+
+</html>

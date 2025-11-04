@@ -1,0 +1,27 @@
+<style>
+    html {
+        font-size: 16px;
+    }
+
+    .parent {
+        font-size: 20px;
+        background: #e2e8f0;
+        padding: 10px;
+    }
+
+    .child-em {
+        font-size: 2em;
+        /* 2 × parent = 40px */
+    }
+
+    .child-rem {
+        font-size: 2rem;
+        /* 2 × root (16px) = 32px */
+    }
+</style>
+
+<div class="parent">
+    Parent Text (20px)
+    <p class="child-em">Child with em (40px)</p>
+    <p class="child-rem">Child with rem (32px)</p>
+</div>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Blog Page</title>
+
+    <style>
+        :root {
+            --primary: #3b82f6;
+            --secondary: #1e3a8a;
+            --text-dark: #0f172a;
+            --text-light: #f8fafc;
+            --bg: #f1f5f9;
+            --font: "Poppins", sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: var(--font);
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: var(--primary);
+            color: white;
+            padding: 1.5rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1.2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #dbeafe;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            color: white;
+            text-align: center;
+            padding: 4rem 2rem;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+
+        /* Blog Section */
+        .blog-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            padding: 3rem 2rem;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .post {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        .post:hover {
+            transform: translateY(-5px);
+        }
+
+        .post img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .post-content {
+            padding: 1.2rem;
+        }
+
+        .post-content h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .post-content p {
+            margin-bottom: 1rem;
+            color: #475569;
+        }
+
+        .read-more {
+            color: var(--secondary);
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .read-more:hover {
+            color: var(--primary);
+        }
+
+        /* Footer */
+        footer {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        /* Responsive Text */
+        @media (max-width: 600px) {
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+
+            header {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>CodeWithRasedul Blog</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Articles</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to My Tech Blog</h2>
+        <p>Sharing insights, tutorials, and stories about web development, design, and technology trends.</p>
+    </section>
+
+    <section class="blog-section">
+        <div class="post">
+            <img src="https://via.placeholder.com/400x200" alt="Blog 1" />
+            <div class="post-content">
+                <h3>Mastering CSS Grid in 2025</h3>
+                <p>Learn how to create modern, responsive layouts easily using CSS Grid and Flexbox together.</p>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </div>
+
+        <div class="post">
+            <img src="https://via.placeholder.com/400x200" alt="Blog 2" />
+            <div class="post-content">
+                <h3>Top 10 VS Code Extensions</h3>
+                <p>Boost your productivity with these must-have extensions for developers in 2025.</p>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </div>
+
+        <div class="post">
+            <img src="https://via.placeholder.com/400x200" alt="Blog 3" />
+            <div class="post-content">
+                <h3>Responsive Design Best Practices</h3>
+                <p>Understand how to make websites look great on all devices using flexible units and media queries.</p>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 CodeWithRasedul — All Rights Reserved</p>
+    </footer>
+</body>
+
+</html>

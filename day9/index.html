@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Master Demo</title>
+    <style>
+        /* Root font-size for rem units */
+        html {
+            font-size: 16px;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            line-height: 1.6;
+            color: #1e293b;
+        }
+
+        /* 🌄 HERO SECTION */
+        .hero {
+            height: 100vh;
+            /* viewport height */
+            width: 100%;
+            background: linear-gradient(120deg, #6366f1, #3b82f6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+            color: white;
+            padding: 2rem;
+            /* rem unit */
+        }
+
+        .hero h1 {
+            font-size: 4vw;
+            /* responsive text size */
+            margin-bottom: 0.5em;
+            /* relative to font-size */
+            letter-spacing: 2px;
+        }
+
+        .hero p {
+            max-width: 60%;
+            font-size: 1.1rem;
+        }
+
+        .hero a {
+            display: inline-block;
+            background: white;
+            color: #3b82f6;
+            margin-top: 2em;
+            padding: 0.8em 2em;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .hero a:hover {
+            background: #e2e8f0;
+        }
+
+        /* 🧠 ABOUT SECTION */
+        .about {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            padding: 5% 10%;
+            /* percent for responsiveness */
+            background: #f8fafc;
+        }
+
+        .about img {
+            width: 40%;
+            /* percentage-based width */
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-text {
+            width: 50%;
+            font-size: 1rem;
+        }
+
+        .about-text h2 {
+            font-size: 2rem;
+            color: #1e3a8a;
+            margin-bottom: 1em;
+        }
+
+        .about-text p {
+            font-size: 1em;
+            margin-bottom: 1.5em;
+        }
+
+        .about-text button {
+            padding: 0.6em 1.5em;
+            border: none;
+            background: #3b82f6;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .about-text button:hover {
+            background: #2563eb;
+        }
+
+        /* 📱 Responsive tweak */
+        @media (max-width: 768px) {
+            .about {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .about img,
+            .about-text {
+                width: 100%;
+            }
+
+            .hero p {
+                max-width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1>Mastering CSS Units</h1>
+        <p>Learn how to mix px, %, em, rem, vh, and vw to build truly responsive layouts that look great on every screen
+            size.</p>
+        <a href="#about">Explore More</a>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Team working">
+        <div class="about-text">
+            <h2>Why Understanding Units Matters</h2>
+            <p>Every CSS unit has its own superpower. Using the right one at the right place makes your design flexible,
+                scalable, and consistent across devices.</p>
+            <button>Learn More</button>
+        </div>
+    </section>
+
+</body>
+
+</html>

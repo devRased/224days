@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Playground</title>
+    <style>
+        body {
+            font-family: Poppins, sans-serif;
+            background: #f1f5f9;
+            padding: 40px;
+        }
+
+        h2 {
+            margin-top: 40px;
+            color: #334155;
+        }
+
+        .grid-container {
+            display: grid;
+            gap: 10px;
+            /* space between items */
+            background: #e2e8f0;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        .grid-item {
+            background: #6366f1;
+            color: white;
+            font-weight: 600;
+            text-align: center;
+            padding: 20px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>1. Simple 2x2 Grid</h2>
+    <div class="grid-container" style="grid-template-columns: 1fr 1fr; grid-template-rows: 150px 150px;">
+        <div class="grid-item">1</div>
+        <div class="grid-item">2</div>
+        <div class="grid-item">3</div>
+        <div class="grid-item">4</div>
+    </div>
+
+    <h2>2. 3 Column Grid</h2>
+    <div class="grid-container" style="grid-template-columns: repeat(3, 1fr); grid-auto-rows: 120px;">
+        <div class="grid-item">A</div>
+        <div class="grid-item">B</div>
+        <div class="grid-item">C</div>
+        <div class="grid-item">D</div>
+        <div class="grid-item">E</div>
+        <div class="grid-item">F</div>
+    </div>
+
+    <h2>3. Grid with Column & Row Spans</h2>
+    <div class="grid-container" style="grid-template-columns: repeat(4, 1fr); grid-auto-rows: 100px;">
+        <div class="grid-item" style="grid-column: span 2; grid-row: span 2;">1</div>
+        <div class="grid-item">2</div>
+        <div class="grid-item">3</div>
+        <div class="grid-item">4</div>
+        <div class="grid-item">5</div>
+    </div>
+
+    <h2>4. Grid Template Areas</h2>
+    <div class="grid-container" style="grid-template-areas:
+  'header header'
+  'sidebar main'
+  'footer footer';
+  grid-template-columns: 1fr 2fr;
+  grid-template-rows: 80px 200px 80px;">
+        <div class="grid-item" style="grid-area: header;">Header</div>
+        <div class="grid-item" style="grid-area: sidebar;">Sidebar</div>
+        <div class="grid-item" style="grid-area: main;">Main</div>
+        <div class="grid-item" style="grid-area: footer;">Footer</div>
+    </div>
+
+</body>
+
+</html>

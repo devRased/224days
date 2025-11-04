@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Landing Page</title>
+    <style>
+        :root {
+            --primary: #0ea5e9;
+            --secondary: #0369a1;
+            --text-dark: #0f172a;
+            --text-light: #f8fafc;
+            --bg: #f1f5f9;
+            --font: 'Poppins', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: var(--font);
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text-dark);
+        }
+
+        header {
+            background: var(--primary);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 3rem;
+        }
+
+        header h1 {
+            font-size: 1.6rem;
+            font-weight: 700;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 1.5rem;
+            list-style: none;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #dbeafe;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 4rem 3rem;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            color: white;
+        }
+
+        .hero-text {
+            max-width: 50%;
+        }
+
+        .hero-text h2 {
+            font-size: 2.5rem;
+        }
+
+        .hero-text p {
+            margin: 1rem 0;
+            line-height: 1.6;
+        }
+
+        .hero-text button {
+            background: white;
+            color: var(--primary);
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .hero-text button:hover {
+            background: #e0f2fe;
+        }
+
+        .hero img {
+            width: 350px;
+            border-radius: 12px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Features Section */
+        .features {
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .features h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--secondary);
+        }
+
+        .feature-list {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .feature {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            width: 250px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        .feature:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .feature h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background: #e0f2fe;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .testimonial {
+            max-width: 600px;
+            margin: 0 auto;
+            font-style: italic;
+            line-height: 1.6;
+        }
+
+        .testimonial span {
+            display: block;
+            margin-top: 1rem;
+            font-weight: bold;
+            color: var(--secondary);
+        }
+
+        /* Call to Action */
+        .cta {
+            background: var(--secondary);
+            color: white;
+            text-align: center;
+            padding: 3rem 2rem;
+        }
+
+        .cta h2 {
+            margin-bottom: 1rem;
+            font-size: 2rem;
+        }
+
+        .cta button {
+            background: white;
+            color: var(--secondary);
+            border: none;
+            padding: 0.8rem 1.5rem;
+            font-size: 1rem;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .cta button:hover {
+            background: #e0f2fe;
+        }
+
+        footer {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>SmartGadget</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Features</a></li>
+                <li><a href="#">Testimonials</a></li>
+                <li><a href="#">Buy Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Reimagine Your Everyday Tech</h2>
+            <p>Introducing SmartGadget — the next generation of wearable technology that keeps you connected, active,
+                and inspired every day.</p>
+            <button>Buy Now</button>
+        </div>
+        <img src="https://via.placeholder.com/350x250" alt="Product Image">
+    </section>
+
+    <section class="features">
+        <h2>Awesome Features</h2>
+        <div class="feature-list">
+            <div class="feature">
+                <h3>💡 Smart Display</h3>
+                <p>Clear, vibrant touchscreen with advanced notification control.</p>
+            </div>
+            <div class="feature">
+                <h3>⚡ Long Battery</h3>
+                <p>Stay charged for up to 10 days with our efficient power system.</p>
+            </div>
+            <div class="feature">
+                <h3>💬 Voice Assistant</h3>
+                <p>Manage tasks and stay connected with built-in voice support.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <h2>What Our Users Say</h2>
+        <p class="testimonial">“SmartGadget completely changed how I stay connected throughout the day. The design is
+            sleek, and the battery life is amazing!”
+            <span>– Sarah J., Tech Enthusiast</span>
+        </p>
+    </section>
+
+    <section class="cta">
+        <h2>Ready to Experience Smart Living?</h2>
+        <button>Get Yours Today</button>
+    </section>
+
+    <footer>
+        <p>© 2025 SmartGadget Inc. | Designed with ❤️ by Rasedul</p>
+    </footer>
+
+</body>
+
+</html>

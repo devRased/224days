@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overlapping Card Design</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f8fafc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            position: relative;
+            width: 700px;
+            height: 300px;
+        }
+
+        .card {
+            width: 220px;
+            height: 280px;
+            border-radius: 16px;
+            color: white;
+            font-weight: 600;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            top: 10px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            transition: all 0.3s ease;
+        }
+
+        .card1 {
+            background: #3b82f6;
+            left: 0;
+            z-index: 1;
+        }
+
+        .card2 {
+            background: #22c55e;
+            left: 120px;
+            z-index: 2;
+        }
+
+        .card3 {
+            background: #f97316;
+            left: 240px;
+            z-index: 3;
+        }
+
+        .card:hover {
+            transform: translateY(-15px) scale(1.05);
+            z-index: 99;
+            /* brings hovered card on top */
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="card card1">Card 1</div>
+        <div class="card card2">Card 2</div>
+        <div class="card card3">Card 3</div>
+    </div>
+
+</body>
+
+</html>

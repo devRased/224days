@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Positioning Example</title>
+    <style>
+        body {
+            font-family: Poppins, sans-serif;
+            margin: 0;
+            background: #f9fafb;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .box {
+            width: 100px;
+            height: 100px;
+            border-radius: 10px;
+            color: white;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .static {
+            background: #3b82f6;
+            position: static;
+        }
+
+        .relative {
+            background: #10b981;
+            position: relative;
+            top: 20px;
+            left: 30px;
+        }
+
+        .absolute {
+            background: #f59e0b;
+            position: absolute;
+            top: 80px;
+            right: 50px;
+        }
+
+        .fixed {
+            background: #ef4444;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+        }
+
+        .sticky {
+            background: #8b5cf6;
+            position: sticky;
+            top: 10px;
+        }
+
+        .container {
+            height: 600px;
+            border: 2px dashed #94a3b8;
+            margin-bottom: 60px;
+            padding: 20px;
+            position: relative;
+            /* For absolute child */
+        }
+
+        p {
+            width: 80%;
+            margin: 20px auto;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Positioning Demo</h1>
+
+    <div class="container">
+        <div class="box static">Static</div>
+        <div class="box relative">Relative</div>
+        <div class="box absolute">Absolute</div>
+        <div class="box sticky">Sticky</div>
+    </div>
+
+    <p>Scroll down to see the Fixed box stay in place.</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse potenti...</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse potenti...</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse potenti...</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse potenti...</p>
+
+    <div class="box fixed">Fixed</div>
+
+</body>
+
+</html>

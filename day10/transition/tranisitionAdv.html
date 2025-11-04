@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Card Transition</title>
+    <style>
+        body {
+            font-family: Poppins, sans-serif;
+            background: #f1f5f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background: white;
+            width: 300px;
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: transform 0.4s ease-in-out, box-shadow 0.4s ease, background 0.4s ease-in-out 0.2s;
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: transform 0.6s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+        }
+
+        .card-content {
+            padding: 20px;
+            text-align: center;
+            transition: color 0.3s ease;
+        }
+
+        .card h3 {
+            margin: 0;
+            color: #1e293b;
+        }
+
+        .card p {
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        .card button {
+            background: #6366f1;
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+
+        /* Hover effects */
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 30px rgba(99, 102, 241, 0.3);
+            background: #eef2ff;
+        }
+
+        .card:hover img {
+            transform: scale(1.1);
+        }
+
+        .card:hover .card-content {
+            color: #4338ca;
+        }
+
+        .card button:hover {
+            background: #4338ca;
+            transform: translateY(-3px);
+        }
+
+        .card button:focus {
+            outline: none;
+            background: #2563eb;
+            transition: background 0.4s ease;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1606813902917-04d5b4a4b0b2?auto=format&fit=crop&w=400&q=80"
+            alt="Product Image">
+        <div class="card-content">
+            <h3>Wireless Headphones</h3>
+            <p>High-quality sound and noise cancellation.</p>
+            <button>Buy Now</button>
+        </div>
+    </div>
+
+</body>
+
+</html>

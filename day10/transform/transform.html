@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transform Showcase</title>
+    <style>
+        body {
+            font-family: Poppins, sans-serif;
+            background: linear-gradient(135deg, #e0e7ff, #f0fdf4);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #1e293b;
+            margin-bottom: 30px;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            width: 120px;
+            height: 120px;
+            background: #6366f1;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: 600;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: transform 0.6s ease, background 0.4s;
+        }
+
+        /* Effects */
+        .translate:hover {
+            transform: translate(40px, -20px);
+            background: #4f46e5;
+        }
+
+        .rotate:hover {
+            transform: rotate(45deg);
+            background: #0ea5e9;
+        }
+
+        .scale:hover {
+            transform: scale(1.4);
+            background: #10b981;
+        }
+
+        .skew:hover {
+            transform: skew(20deg, 10deg);
+            background: #f59e0b;
+        }
+
+        .multi:hover {
+            transform: translate(20px, 10px) rotate(15deg) scale(1.2);
+            background: #ef4444;
+        }
+
+        .origin {
+            transform-origin: top left;
+        }
+
+        .origin:hover {
+            transform: rotate(45deg);
+            background: #8b5cf6;
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 14px;
+            color: #475569;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Transform Showcase</h1>
+
+    <div class="container">
+        <div class="card translate">Translate</div>
+        <div class="card rotate">Rotate</div>
+        <div class="card scale">Scale</div>
+        <div class="card skew">Skew</div>
+        <div class="card multi">Multi</div>
+        <div class="card origin">Origin</div>
+    </div>
+
+    <footer>Hover each card to see the transform effect ✨</footer>
+
+</body>
+
+</html>

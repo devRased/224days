@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Part 4 - Pro / Enterprise Forms (36-50)</title>
+</head>
+
+<body>
+
+    <!-- 36. Password Reset -->
+    <section id="password-reset">
+        <h2>Password Reset</h2>
+        <form action="/password-reset" method="post">
+            <label>Email:</label>
+            <input type="email" name="email" required><br><br>
+            <input type="submit" value="Send Reset Link">
+        </form>
+    </section>
+    <hr>
+
+    <!-- 37. Settings / Preferences -->
+    <section id="settings-preferences">
+        <h2>Settings / Preferences</h2>
+        <form action="/update-settings" method="post">
+            <label>Theme:</label>
+            <select name="theme">
+                <option>Light</option>
+                <option>Dark</option>
+            </select><br><br>
+
+            <label><input type="checkbox" name="email_notifications"> Email Notifications</label><br>
+            <label><input type="checkbox" name="sms_notifications"> SMS Notifications</label><br><br>
+
+            <input type="submit" value="Save Settings">
+        </form>
+    </section>
+    <hr>
+
+    <!-- 38. Admin CRUD -->
+    <section id="admin-crud">
+        <h2>Admin - Add/Edit/Delete Item</h2>
+        <form action="/admin-crud" method="post">
+            <label>Item Name:</label>
+            <input type="text" name="item_name" required><br><br>
+            <label>Description:</label>
+            <textarea name="description" rows="3"></textarea><br><br>
+            <label>Price:</label>
+            <input type="number" name="price" required><br><br>
+            <input type="submit" value="Save Item">
+        </form>
+    </section>
+    <hr>
+
+    <!-- 39. API Submission Form -->
+    <section id="api-form">
+        <h2>API Submission Form</h2>
+        <form action="/api-submit" method="post">
+            <input type="hidden" name="token" value="123abc">
+            <label>Data Input:</label>
+            <input type="text" name="data" required><br><br>
+            <input type="submit" value="Send API Request">
+        </form>
+    </section>
+    <hr>
+
+    <!-- 40. Data Import Form -->
+    <section id="import-form">
+        <h2>Data Import Form</h2>
+        <form action="/import" method="post" enctype="multipart/form-data">
+            <label>Select File:</label>
+            <input type="file" name="import_file" accept=".csv,.xlsx" required><br><br>
+            <label>Map Columns:</label>
+            <select name="map_column">
+                <option>Name</option>
+                <option>Email</option>
+                <option>Phone</option>
+            </select><br><br>
+            <input type="submit" value="Import Data">
+        </form>
+    </section>
+    <hr>
+
+    <!-- 41. Analytics Filter -->
+    <section id="analytics-filter">
+        <h2>Analytics Filter</h2>
+        <form action="/analytics" method="get">
+            <label>Start Date:</label>
+            <input type="date" name="start" required><br><br>
+            <label>End Date:</label>
+            <input type="date" name="end" required><br><br>
+            <label>Category:</label>
+            <select name="category">
+                <option>Sales</option>
+                <option>Users</option>
+                <option>Traffic</option>
+            </select><br><br>
+            <input type="submit" value="Apply Filter">
+        </form>
+    </section>
+    <hr>
+
+    <!-- 42. Bug Report Form -->
+    <section id="bug-report">
+        <h2>Bug Report Form</h2>
+        <form action="/bug-report" method="post" enctype="multipart/form-data">
+            <label>Title:</label>
+            <input type="text" name="title" required><br><br>
+            <label>Description:</label>
+            <textarea name="description" rows="4" required></textarea><br><br>
+            <label>Attach Screenshot:</label>
+            <input type="file" name="screenshot" accept="image/*"><br><br>
+            <input type="submit" value="Report Bug">
+        </form>
+    </section>
+    <hr>
+
+    <!-- 43. Consent / Policy Form -->
+    <section id="consent-form">
+        <h2>Consent / Policy</h2>
+        <form action="/consent" method="post">
+            <label>Name:</label>
+            <input type="text" name="name" required><br><br>
+            <label>Email:</label>
+            <input type="email" name="email" required><br><br>
+            <label><input type="checkbox" name="agree" required> I agree to the Terms & Conditions</label><br><br>
+            <input type="submit" value="Submit">
+        </form>
+    </section>
+    <hr>
+
+    <!-- 44. AI Prompt Form -->
+    <section id="ai-prompt">
+        <h2>AI Prompt</h2>
+        <form action="/ai" method="post">
+            <label>Enter Prompt:</label>
+            <textarea name="prompt" rows="4" required></textarea><br><br>
+            <input type="submit" value="Generate">
+        </form>
+    </section>
+    <hr>
+
+    <!-- 45. Support Chat Inline -->
+    <section id="support-chat">
+        <h2>Support Chat Inline</h2>
+        <form action="/chat" method="post">
+            <label>Message:</label>
+            <input type="text" name="message" required>
+            <input type="submit" value="Send">
+        </form>
+    </section>
+    <hr>
+
+    <!-- 46. Survey Hybrid -->
+    <section id="survey-hybrid">
+        <h2>Survey Hybrid</h2>
+        <form action="/survey-hybrid" method="post">
+            <p>Rate our features:</p>
+            <label><input type="radio" name="feature_rating" value="1"> 1</label>
+            <label><input type="radio" name="feature_rating" value="2"> 2</label>
+            <label><input type="radio" name="feature_rating" value="3"> 3</label>
+            <label><input type="radio" name="feature_rating" value="4"> 4</label>
+            <label><input type="radio" name="feature_rating" value="5"> 5</label><br><br>
+            <label>Comments:</label><br>
+            <textarea name="comments" rows="3"></textarea><br><br>
+            <input type="submit" value="Submit Survey">
+        </form>
+    </section>
+    <hr>
+
+    <!-- 47. Project Submission Form -->
+    <section id="project-submit">
+        <h2>Project Submission</h2>
+        <form action="/project" method="post" enctype="multipart/form-data">
+            <label>Project Name:</label>
+            <input type="text" name="project_name" required><br><br>
+            <label>Description:</label>
+            <textarea name="description" rows="4"></textarea><br><br>
+            <label>Upload Files:</label>
+            <input type="file" name="files[]" multiple><br><br>
+            <input type="submit" value="Submit Project">
+        </form>
+    </section>
+    <hr>
+
+    <!-- 48. Membership / Subscription -->
+    <section id="membership">
+        <h2>Membership / Subscription</h2>
+        <form action="/subscribe" method="post">
+            <label>Select Plan:</label>
+            <select name="plan">
+                <option>Basic</option>
+                <option>Pro</option>
+                <option>Enterprise</option>
+            </select><br><br>
+            <label>Email:</label>
+            <input type="email" name="email" required><br><br>
+            <input type="submit" value="Subscribe">
+        </form>
+    </section>
+    <hr>
+
+    <!-- 49. Contact CRM Form -->
+    <section id="contact-crm">
+        <h2>Contact CRM Form</h2>
+        <form action="/crm" method="post">
+            <label>Name:</label>
+            <input type="text" name="name" required><br><br>
+            <label>Email:</label>
+            <input type="email" name="email" required><br><br>
+            <label>Phone:</label>
+            <input type="tel" name="phone"><br><br>
+            <label>Notes:</label>
+            <textarea name="notes" rows="3"></textarea><br><br>
+            <input type="submit" value="Add Contact">
+        </form>
+    </section>
+    <hr>
+
+    <!-- 50. Admin Dashboard Login -->
+    <section id="admin-login">
+        <h2>Admin Dashboard Login</h2>
+        <form action="/admin-login" method="post">
+            <label>Username:</label>
+            <input type="text" name="username" required><br><br>
+            <label>Password:</label>
+            <input type="password" name="password" required><br><br>
+            <label><input type="checkbox" name="remember"> Remember Me</label><br><br>
+            <input type="submit" value="Login">
+        </form>
+    </section>
+
+    <hr>
+    <p>— End of Part 4 (Forms 36–50) —</p>
+
+</body>
+
+</html>

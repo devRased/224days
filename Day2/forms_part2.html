@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Part 2 - Intermediate Forms (11-20)</title>
+</head>
+
+<body>
+
+    <!-- ---- 11. Checkout Form ---- -->
+    <section id="checkout-form">
+        <h2>Checkout Form</h2>
+        <form action="/checkout" method="post">
+            <fieldset>
+                <legend>Billing Information</legend>
+                <label for="bill-name">Full Name</label><br>
+                <input type="text" id="bill-name" name="billing_name" required><br><br>
+
+                <label for="bill-email">Email</label><br>
+                <input type="email" id="bill-email" name="billing_email" required><br><br>
+
+                <label for="bill-address">Address</label><br>
+                <input type="text" id="bill-address" name="billing_address" required><br><br>
+
+                <label for="bill-country">Country</label><br>
+                <select id="bill-country" name="billing_country" required>
+                    <option value="">Select country</option>
+                    <option>Bangladesh</option>
+                    <option>India</option>
+                    <option>USA</option>
+                    <option>UK</option>
+                </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>Payment Method</legend>
+                <label><input type="radio" name="payment_method" value="card" required> Credit Card</label><br>
+                <label><input type="radio" name="payment_method" value="paypal"> PayPal</label><br>
+                <label><input type="radio" name="payment_method" value="cod"> Cash on Delivery</label>
+            </fieldset><br>
+
+            <input type="submit" value="Complete Purchase">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ---- 12. Job Application Form ---- -->
+    <section id="job-form">
+        <h2>Job Application Form</h2>
+        <form action="/apply" method="post" enctype="multipart/form-data">
+            <label for="job-name">Full Name</label><br>
+            <input type="text" id="job-name" name="name" required><br><br>
+
+            <label for="job-email">Email</label><br>
+            <input type="email" id="job-email" name="email" required><br><br>
+
+            <label for="job-position">Position Applied</label><br>
+            <input type="text" id="job-position" name="position" placeholder="e.g., Web Developer"><br><br>
+
+            <label for="job-resume">Upload Resume</label><br>
+            <input type="file" id="job-resume" name="resume" accept=".pdf,.docx" required><br><br>
+
+            <label for="job-message">Cover Letter</label><br>
+            <textarea id="job-message" name="message" rows="5" placeholder="Write your message..."></textarea><br><br>
+
+            <input type="submit" value="Submit Application">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ---- 13. Booking Form ---- -->
+    <section id="booking-form">
+        <h2>Booking Form</h2>
+        <form action="/booking" method="post">
+            <label for="book-name">Full Name</label><br>
+            <input type="text" id="book-name" name="name" required><br><br>
+
+            <label for="book-date">Booking Date</label><br>
+            <input type="date" id="book-date" name="date" required><br><br>
+
+            <label for="book-time">Time</label><br>
+            <input type="time" id="book-time" name="time"><br><br>
+
+            <label for="book-service">Service</label><br>
+            <select id="book-service" name="service">
+                <option value="">Select Service</option>
+                <option>Haircut</option>
+                <option>Facial</option>
+                <option>Massage</option>
+            </select><br><br>
+
+            <input type="submit" value="Book Appointment">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ---- 14. Multi-Step Form (Simplified) ---- -->
+    <section id="multi-step-form">
+        <h2>Multi-Step Form (Simplified)</h2>
+        <form action="/multi-step" method="post">
+            <fieldset>
+                <legend>Step 1: Personal Info</legend>
+                <input type="text" name="name" placeholder="Your name" required><br>
+                <input type="email" name="email" placeholder="Your email" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Step 2: Preferences</legend>
+                <select name="plan" required>
+                    <option value="">Choose Plan</option>
+                    <option>Basic</option>
+                    <option>Pro</option>
+                    <option>Premium</option>
+                </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>Step 3: Confirm</legend>
+                <label><input type="checkbox" required> I agree to terms</label>
+            </fieldset>
+
+            <input type="submit" value="Finish">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ---- 15. Calculator Form ---- -->
+    <section id="calculator-form">
+        <h2>Calculator Form</h2>
+        <form id="calc-form" action="#">
+            <label>Number 1</label>
+            <input type="number" name="num1" required><br><br>
+            <label>Number 2</label>
+            <input type="number" name="num2" required><br><br>
+
+            <label>Operation</label>
+            <select name="operation" required>
+                <option value="add">Add</option>
+                <option value="sub">Subtract</option>
+                <option value="mul">Multiply</option>
+                <option value="div">Divide</option>
+            </select><br><br>
+
+            <input type="submit" value="Calculate">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ---- 16. File Upload Form ---- -->
+    <section id="file-upload-form">
+        <h2>File Upload Form</h2>
+        <form action="/upload" method="post" enctype="multipart/form-data">
+            <label for="file-name">Choose a file:</label><br>
+            <input type="file" id="file-name" name="upload_file" required><br><br>
+
+            <label for="desc">File Description</label><br>
+            <textarea id="desc" name="description" rows="3"></textarea><br><br>
+
+            <input type="submit" value="Upload File">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ---- 17. Support Ticket Form ---- -->
+    <section id="support-form">
+        <h2>Support Ticket Form</h2>
+        <form action="/support" method="post" enctype="multipart/form-data">
+            <label for="sup-name">Name</label><br>
+            <input type="text" id="sup-name" name="name" required><br><br>
+
+            <label for="sup-email">Email</label><br>
+            <input type="email" id="sup-email" name="email" required><br><br>
+
+            <label for="sup-subject">Subject</label><br>
+            <input type="text" id="sup-subject" name="subject" required><br><br>
+
+            <label for="sup-details">Details</label><br>
+            <textarea id="sup-details" name="details" rows="5" required></textarea><br><br>
+
+            <label for="sup-file">Attach Screenshot (optional)</label><br>
+            <input type="file" id="sup-file" name="screenshot"><br><br>
+
+            <input type="submit" value="Submit Ticket">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ---- 18. Quote Request Form ---- -->
+    <section id="quote-form">
+        <h2>Quote Request Form</h2>
+        <form action="/quote" method="post">
+            <label for="q-name">Name</label><br>
+            <input type="text" id="q-name" name="name" required><br><br>
+
+            <label for="q-email">Email</label><br>
+            <input type="email" id="q-email" name="email" required><br><br>
+
+            <label for="q-service">Service Required</label><br>
+            <select id="q-service" name="service" required>
+                <option>Web Design</option>
+                <option>SEO Optimization</option>
+                <option>Maintenance</option>
+            </select><br><br>
+
+            <label for="q-budget">Estimated Budget ($)</label><br>
+            <input type="number" id="q-budget" name="budget"><br><br>
+
+            <input type="submit" value="Request Quote">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ---- 19. Donation Form ---- -->
+    <section id="donation-form">
+        <h2>Donation Form</h2>
+        <form action="/donate" method="post">
+            <label for="d-name">Full Name</label><br>
+            <input type="text" id="d-name" name="name" required><br><br>
+
+            <label for="d-amount">Amount ($)</label><br>
+            <input type="number" id="d-amount" name="amount" required><br><br>
+
+            <label>Payment Method</label><br>
+            <label><input type="radio" name="payment" value="card" required> Credit Card</label>
+            <label><input type="radio" name="payment" value="paypal"> PayPal</label><br><br>
+
+            <input type="submit" value="Donate Now">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ---- 20. Appointment Form ---- -->
+    <section id="appointment-form">
+        <h2>Appointment Form</h2>
+        <form action="/appointment" method="post">
+            <label for="a-name">Full Name</label><br>
+            <input type="text" id="a-name" name="name" required><br><br>
+
+            <label for="a-email">Email</label><br>
+            <input type="email" id="a-email" name="email" required><br><br>
+
+            <label for="a-date">Preferred Date</label><br>
+            <input type="date" id="a-date" name="date" required><br><br>
+
+            <label for="a-time">Preferred Time</label><br>
+            <input type="time" id="a-time" name="time"><br><br>
+
+            <input type="submit" value="Confirm Appointment">
+        </form>
+    </section>
+
+    <hr>
+    <p>— End of Part 2 (Forms 11–20) —</p>
+
+</body>
+
+</html>

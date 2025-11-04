@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced CSS Practice</title>
+    <style>
+        /* Body */
+        body {
+            font-family: Poppins, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f1f5f9;
+        }
+
+        h1,
+        h2 {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        /* Container */
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            padding: 20px;
+        }
+
+        /* Gradient Box */
+        .gradient-box {
+            width: 300px;
+            height: 150px;
+            background: linear-gradient(to right, #3b82f6, #6366f1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .gradient-box:hover {
+            transform: scale(1.05);
+        }
+
+        /* Radial Gradient Box */
+        .radial-box {
+            width: 300px;
+            height: 150px;
+            background: radial-gradient(circle, #f43f5e, #fbbf24);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .radial-box:hover {
+            transform: scale(1.05);
+        }
+
+        /* Background Image Box */
+        .bg-image-box {
+            width: 300px;
+            height: 150px;
+            background-image: url('https://via.placeholder.com/300x150');
+            background-size: cover;
+            background-position: center;
+            border-radius: 10px;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            transition: transform 0.3s;
+        }
+
+        .bg-image-box:hover {
+            transform: scale(1.05);
+        }
+
+        /* Text Effects */
+        .text-effect {
+            color: #1e40af;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+            letter-spacing: 2px;
+            line-height: 1.5;
+            font-size: 24px;
+            transition: color 0.3s;
+        }
+
+        .text-effect:hover {
+            color: #6366f1;
+        }
+
+        /* Buttons */
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            background: #3b82f6;
+            color: white;
+            font-weight: 600;
+            border-radius: 6px;
+            transition: background 0.3s, transform 0.3s;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #2563eb;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Advanced CSS Practice Page</h1>
+
+    <div class="container">
+        <!-- Gradient -->
+        <div class="gradient-box">Linear Gradient Box</div>
+
+        <!-- Radial Gradient -->
+        <div class="radial-box">Radial Gradient Box</div>
+
+        <!-- Background Image -->
+        <div class="bg-image-box">Background Image Box</div>
+
+        <!-- Text Effects -->
+        <h2 class="text-effect">Stylish Text with Shadow & Letter Spacing</h2>
+
+        <!-- Button with Hover -->
+        <button class="btn">Hover Me</button>
+    </div>
+
+</body>
+
+</html>

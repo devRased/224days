@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ===========================
+         🔰 BASIC META
+    ============================ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- ===========================
+         🔒 CACHE & SECURITY CONTROL
+    ============================ -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+
+    <!-- ===========================
+         📄 SEO META TAGS
+    ============================ -->
+    <title>Website Title | Your Brand Name</title>
+    <meta name="description" content="A short description of your page for SEO (max 160 characters)">
+    <meta name="keywords" content="HTML, CSS, WordPress, Web Development">
+    <meta name="author" content="Md Rasedul Islam">
+
+    <!-- ===========================
+         🌐 SOCIAL MEDIA (Open Graph + Twitter)
+    ============================ -->
+    <!-- Open Graph -->
+    <meta property="og:title" content="Website Title">
+    <meta property="og:description" content="Short description of your website or page.">
+    <meta property="og:image" content="images/og-image.jpg">
+    <meta property="og:url" content="https://yourwebsite.com">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Website Title">
+    <meta name="twitter:description" content="Short description for Twitter preview.">
+    <meta name="twitter:image" content="images/twitter-image.jpg">
+
+    <!-- ===========================
+         🧭 FAVICON & MANIFEST
+    ============================ -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="manifest" href="manifest.json">
+
+    <!-- ===========================
+         🎨 STYLESHEETS
+    ============================ -->
+    <!-- Normalize CSS (Optional) -->
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"> -->
+
+    <!-- Bootstrap (Optional) -->
+    <!-- <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"> -->
+
+    <!-- Main Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <!-- ===========================
+         🧱 SITE STRUCTURE
+    ============================ -->
+
+    <header>
+        <nav>
+            <h1>Your Brand Name</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h2>Welcome to My Website</h2>
+            <p>This is a professional HTML5 boilerplate for modern web projects.</p>
+        </section>
+
+        <section id="content">
+            <article>
+                <h3>Why This Boilerplate?</h3>
+                <p>Optimized for SEO, speed, and scalability. Perfect for WordPress or static sites.</p>
+            </article>
+        </section>
+    </main>
+
+    <aside>
+        <h4>Quick Links</h4>
+        <ul>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">GitHub Repo</a></li>
+        </ul>
+    </aside>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Md Rasedul Islam | All Rights Reserved.</p>
+    </footer>
+
+    <!-- ===========================
+         ⚙️ SCRIPTS
+    ============================ -->
+    <!-- Bootstrap JS (Optional) -->
+    <!-- <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script> -->
+    <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script> -->
+    <!-- <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script> -->
+
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+
+    <script>
+        // Dynamic Year in Footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>

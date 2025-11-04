@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Homepage Demo</title>
+<style>
+/* CSS Variables for breakpoints */
+:root {
+  --vsm: 320px;
+  --sm: 576px;
+  --md: 768px;
+  --lg: 992px;
+  --xl: 1024px;
+  --2xl: 1536px;
+}
+
+/* Base Styles (Mobile First) */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f9fafb;
+  color: #1f2937;
+}
+
+a { text-decoration: none; color: inherit; }
+
+header {
+  background: #6366f1;
+  color: white;
+  padding: 15px 10px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.nav-links {
+  display: none; /* hide by default on mobile */
+  flex-direction: column;
+  width: 100%;
+}
+
+.nav-links a {
+  margin: 10px 0;
+  font-weight: 500;
+}
+
+.menu-toggle {
+  display: block;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background: #e0f2fe;
+}
+
+.hero h1 { margin: 0 0 15px; font-size: 1.8rem; }
+.hero p { margin: 0; font-size: 1rem; }
+
+/* Features Grid */
+.features {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 30px 10px;
+}
+
+.feature-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+}
+.feature-card:hover { transform: translateY(-5px); }
+
+/* Footer */
+footer {
+  background: #1f2937;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+}
+
+/* -------- Breakpoints -------- */
+
+/* sm: 576px+ */
+@media (min-width: var(--sm)) {
+  nav .nav-links {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    width: auto;
+  }
+  .menu-toggle { display: none; }
+}
+
+/* md: 768px+ */
+@media (min-width: var(--md)) {
+  .hero h1 { font-size: 2rem; }
+  .hero p { font-size: 1.1rem; }
+  .features { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* lg: 992px+ */
+@media (min-width: var(--lg)) {
+  .features { grid-template-columns: repeat(3, 1fr); }
+  .hero h1 { font-size: 2.5rem; }
+  .hero p { font-size: 1.2rem; }
+}
+
+/* xl: 1024px+ */
+@media (min-width: var(--xl)) {
+  nav { max-width: 1100px; }
+  .hero { padding: 100px 20px; }
+}
+
+/* 2xl: 1536px+ */
+@media (min-width: var(--2xl)) {
+  nav { max-width: 1400px; }
+  .hero h1 { font-size: 3rem; }
+  .hero p { font-size: 1.3rem; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo"><strong>MySite</strong></div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰ Menu</div>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Welcome to My Responsive Page</h1>
+  <p>Mobile-first design using vsm → 2xl breakpoints</p>
+</section>
+
+<section class="features">
+  <div class="feature-card">Feature 1</div>
+  <div class="feature-card">Feature 2</div>
+  <div class="feature-card">Feature 3</div>
+  <div class="feature-card">Feature 4</div>
+  <div class="feature-card">Feature 5</div>
+  <div class="feature-card">Feature 6</div>
+</section>
+
+<footer>
+  &copy; 2025 MySite. All Rights Reserved.
+</footer>
+
+<script>
+function toggleMenu() {
+  const nav = document.querySelector('.nav-links');
+  nav.style.display = (nav.style.display === 'flex') ? 'none' : 'flex';
+}
+</script>
+
+</body>
+</html>

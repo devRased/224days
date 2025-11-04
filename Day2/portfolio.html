@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md Rasedul Islam Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header,
+        nav,
+        main,
+        section,
+        article,
+        aside,
+        footer {
+            padding: 20px;
+            margin: 10px;
+            border: 1px solid #ccc;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-right: 15px;
+        }
+
+        aside {
+            background: #f9f9f9;
+        }
+
+        figure {
+            margin: 0;
+        }
+
+        figcaption {
+            font-style: italic;
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        form input,
+        form textarea,
+        form select {
+            display: block;
+            margin-bottom: 10px;
+            padding: 5px;
+            width: 100%;
+            max-width: 400px;
+        }
+
+        input[type="submit"] {
+            width: auto;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <h1>Md Rasedul Islam</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#feedback">Feedback</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello! I am Md Rasedul Islam, aspiring WordPress full-stack developer. I build professional websites
+                using semantic HTML, forms, and best practices.</p>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <article>
+                <h3>Landing Page Project</h3>
+                <figure>
+                    <img src="project1.jpg" alt="Landing Page Screenshot" width="300">
+                    <figcaption>Landing Page Design</figcaption>
+                </figure>
+                <p>HTML + CSS landing page with responsive layout.</p>
+            </article>
+
+            <article>
+                <h3>Dashboard UI Project</h3>
+                <figure>
+                    <img src="project2.jpg" alt="Dashboard Screenshot" width="300">
+                    <figcaption>Dashboard UI Design</figcaption>
+                </figure>
+                <p>Dashboard layout with semantic HTML structure.</p>
+            </article>
+
+            <article>
+                <h3>Portfolio Mini Project</h3>
+                <figure>
+                    <img src="project3.jpg" alt="Portfolio Screenshot" width="300">
+                    <figcaption>Portfolio Page Example</figcaption>
+                </figure>
+                <p>Showcasing multiple projects with semantic tags and images.</p>
+            </article>
+
+            <aside>
+                <h4>Related Links</h4>
+                <ul>
+                    <li><a href="#">CSS Tutorials</a></li>
+                    <li><a href="#">JavaScript Basics</a></li>
+                    <li><a href="#">WordPress Development</a></li>
+                </ul>
+            </aside>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form action="/contact" method="post">
+                <label>Name:</label>
+                <input type="text" name="name" required>
+                <label>Email:</label>
+                <input type="email" name="email" required>
+                <label>Message:</label>
+                <textarea name="message" rows="4"></textarea>
+                <input type="submit" value="Send Message">
+            </form>
+        </section>
+
+        <!-- Feedback Section -->
+        <section id="feedback">
+            <h2>Feedback Form</h2>
+            <form action="/feedback" method="post">
+                <p>Rate my portfolio:</p>
+                <label><input type="radio" name="rating" value="excellent" required> Excellent</label>
+                <label><input type="radio" name="rating" value="good"> Good</label>
+                <label><input type="radio" name="rating" value="poor"> Poor</label>
+
+                <p>Features you like:</p>
+                <label><input type="checkbox" name="feature" value="design"> Design</label>
+                <label><input type="checkbox" name="feature" value="layout"> Layout</label>
+                <label><input type="checkbox" name="feature" value="usability"> Usability</label>
+
+                <label>Comments:</label>
+                <textarea name="comments" rows="4" placeholder="Your comments..."></textarea>
+
+                <input type="submit" value="Submit Feedback">
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Md Rasedul Islam. All rights reserved.</p>
+        <p>Follow me on <a href="#">LinkedIn</a> | <a href="#">GitHub</a> | <a href="#">Twitter</a></p>
+    </footer>
+
+</body>
+
+</html>

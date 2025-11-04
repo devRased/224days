@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 2 – Mini Projects</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header,
+        nav,
+        main,
+        section,
+        article,
+        aside,
+        footer {
+            padding: 20px;
+            margin: 10px;
+            border: 1px solid #ccc;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-right: 15px;
+        }
+
+        aside {
+            background: #f9f9f9;
+        }
+
+        figure {
+            margin: 0;
+        }
+
+        figcaption {
+            font-style: italic;
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        form input,
+        form textarea,
+        form select {
+            display: block;
+            margin-bottom: 10px;
+            padding: 5px;
+            width: 100%;
+            max-width: 400px;
+        }
+
+        input[type="submit"] {
+            width: auto;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <h1>Md Rasedul Islam – Mini Projects</h1>
+        <nav>
+            <ul>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#feedback">Feedback</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Project 1: Contact / Newsletter Form -->
+        <section id="contact">
+            <h2>Contact / Newsletter Form</h2>
+            <form action="/contact" method="post">
+                <label>Name:</label>
+                <input type="text" name="name" required>
+                <label>Email:</label>
+                <input type="email" name="email" required>
+                <label>Message:</label>
+                <textarea name="message" rows="4" required></textarea>
+                <input type="submit" value="Send Message">
+            </form>
+        </section>
+        <hr>
+
+        <!-- Project 2: Portfolio Page -->
+        <section id="portfolio">
+            <h2>Portfolio Projects</h2>
+
+            <article>
+                <h3>Project One</h3>
+                <figure>
+                    <img src="project1.jpg" alt="Project One Screenshot" width="300">
+                    <figcaption>Landing Page Design</figcaption>
+                </figure>
+                <p>This project is a landing page built with HTML & CSS.</p>
+            </article>
+
+            <article>
+                <h3>Project Two</h3>
+                <figure>
+                    <img src="project2.jpg" alt="Project Two Screenshot" width="300">
+                    <figcaption>Dashboard UI Design</figcaption>
+                </figure>
+                <p>This project is a dashboard UI using semantic HTML structure.</p>
+            </article>
+
+            <aside>
+                <h4>Related Links</h4>
+                <ul>
+                    <li><a href="#">CSS Grid Tutorial</a></li>
+                    <li><a href="#">JavaScript Basics</a></li>
+                    <li><a href="#">WordPress Development</a></li>
+                </ul>
+            </aside>
+        </section>
+        <hr>
+
+        <!-- Project 3: Feedback / Survey Form -->
+        <section id="feedback">
+            <h2>Feedback / Survey Form</h2>
+            <form action="/feedback" method="post">
+                <p>Rate our services:</p>
+                <label><input type="radio" name="rating" value="excellent" required> Excellent</label>
+                <label><input type="radio" name="rating" value="good"> Good</label>
+                <label><input type="radio" name="rating" value="poor"> Poor</label>
+
+                <p>Which features do you use?</p>
+                <label><input type="checkbox" name="feature" value="speed"> Speed</label>
+                <label><input type="checkbox" name="feature" value="design"> Design</label>
+                <label><input type="checkbox" name="feature" value="support"> Support</label>
+
+                <label>Additional Comments:</label>
+                <textarea name="comments" rows="4" placeholder="Your comments..."></textarea>
+
+                <input type="submit" value="Submit Feedback">
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Md Rasedul Islam. All rights reserved.</p>
+        <p>Follow me on <a href="#">LinkedIn</a> | <a href="#">GitHub</a> | <a href="#">Twitter</a></p>
+    </footer>
+
+</body>
+
+</html>

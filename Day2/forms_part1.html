@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Part 1 - Basic Forms (1-10) - Skeletons</title>
+</head>
+
+<body>
+
+    <!-- ---- 1. Contact Form ---- -->
+    <section id="contact-form">
+        <h2>Contact Form</h2>
+        <form action="/submit-contact" method="post" autocomplete="on">
+            <fieldset>
+                <legend>Contact Us</legend>
+
+                <label for="c-name">Full Name</label><br>
+                <input type="text" id="c-name" name="name" placeholder="Your full name" required><br><br>
+
+                <label for="c-email">Email</label><br>
+                <input type="email" id="c-email" name="email" placeholder="you@example.com" required><br><br>
+
+                <label for="c-subject">Subject</label><br>
+                <input type="text" id="c-subject" name="subject" placeholder="Subject" required><br><br>
+
+                <label for="c-message">Message</label><br>
+                <textarea id="c-message" name="message" rows="5" placeholder="Write your message..."
+                    required></textarea><br><br>
+
+                <input type="submit" value="Send Message">
+            </fieldset>
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ---- 2. Login Form ---- -->
+    <section id="login-form">
+        <h2>Login Form</h2>
+        <form action="/auth/login" method="post" autocomplete="on">
+            <label for="login-username">Username or Email</label><br>
+            <input type="text" id="login-username" name="username" placeholder="Username or email" required><br><br>
+
+            <label for="login-password">Password</label><br>
+            <input type="password" id="login-password" name="password" placeholder="Password" required><br><br>
+
+            <label>
+                <input type="checkbox" name="remember" value="1"> Remember me
+            </label><br><br>
+
+            <input type="submit" value="Login">
+            <a href="#reset-password" style="margin-left:10px;">Forgot password?</a>
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ---- 3. Signup / Registration Form ---- -->
+    <section id="signup-form">
+        <h2>Signup / Registration Form</h2>
+        <form action="/auth/register" method="post" autocomplete="on">
+            <fieldset>
+                <legend>Create an Account</legend>
+
+                <label for="s-name">Full Name</label><br>
+                <input type="text" id="s-name" name="fullname" placeholder="Your full name" required><br><br>
+
+                <label for="s-email">Email</label><br>
+                <input type="email" id="s-email" name="email" placeholder="you@example.com" required><br><br>
+
+                <label for="s-username">Username</label><br>
+                <input type="text" id="s-username" name="username" placeholder="Choose a username" required
+                    minlength="3"><br><br>
+
+                <label for="s-password">Password</label><br>
+                <input type="password" id="s-password" name="password" placeholder="Create a password" required
+                    minlength="6"><br><br>
+
+                <label for="s-password-confirm">Confirm Password</label><br>
+                <input type="password" id="s-password-confirm" name="password_confirm" placeholder="Confirm password"
+                    required minlength="6"><br><br>
+
+                <input type="submit" value="Sign Up">
+            </fieldset>
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ---- 4. Search Form ---- -->
+    <section id="search-form">
+        <h2>Search Form</h2>
+        <form action="/search" method="get" role="search" autocomplete="off">
+            <label for="q">Search the site</label><br>
+            <input type="search" id="q" name="q" placeholder="Type keywords and press Enter" required>
+            <input type="submit" value="Search">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ---- 5. Newsletter Subscription Form ---- -->
+    <section id="newsletter-form">
+        <h2>Newsletter Subscription</h2>
+        <form action="/subscribe" method="post" autocomplete="on">
+            <label for="news-email">Email</label><br>
+            <input type="email" id="news-email" name="email" placeholder="you@example.com" required>
+            <input type="hidden" name="source" value="homepage-block">
+            <input type="submit" value="Subscribe">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ---- 6. Feedback Form ---- -->
+    <section id="feedback-form">
+        <h2>Feedback Form</h2>
+        <form action="/feedback" method="post" autocomplete="on">
+            <label for="fb-name">Name (optional)</label><br>
+            <input type="text" id="fb-name" name="name" placeholder="Your name"><br><br>
+
+            <label for="fb-email">Email (optional)</label><br>
+            <input type="email" id="fb-email" name="email" placeholder="you@example.com"><br><br>
+
+            <label for="fb-rating">Rating</label><br>
+            <select id="fb-rating" name="rating" required>
+                <option value="">-- Choose Rating --</option>
+                <option value="5">5 - Excellent</option>
+                <option value="4">4 - Good</option>
+                <option value="3">3 - Fair</option>
+                <option value="2">2 - Poor</option>
+                <option value="1">1 - Terrible</option>
+            </select><br><br>
+
+            <label for="fb-comments">Comments</label><br>
+            <textarea id="fb-comments" name="comments" rows="4"
+                placeholder="Tell us what you think..."></textarea><br><br>
+
+            <input type="submit" value="Send Feedback">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ---- 7. Comment Form (for blog posts) ---- -->
+    <section id="comment-form">
+        <h2>Comment Form</h2>
+        <form action="/post/comment" method="post" autocomplete="on">
+            <label for="cm-name">Name</label><br>
+            <input type="text" id="cm-name" name="name" placeholder="Your name" required><br><br>
+
+            <label for="cm-email">Email</label><br>
+            <input type="email" id="cm-email" name="email" placeholder="you@example.com" required><br><br>
+
+            <label for="cm-comment">Comment</label><br>
+            <textarea id="cm-comment" name="comment" rows="5" placeholder="Write your comment..."
+                required></textarea><br><br>
+
+            <!-- hidden input to link to post id -->
+            <input type="hidden" name="post_id" value="123">
+
+            <input type="submit" value="Post Comment">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ---- 8. Simple Survey Form ---- -->
+    <section id="survey-form">
+        <h2>Simple Survey</h2>
+        <form action="/survey/submit" method="post" autocomplete="on">
+            <fieldset>
+                <legend>Quick Survey</legend>
+
+                <p>How did you hear about us?</p>
+                <label><input type="radio" name="source" value="search" required> Search engine</label><br>
+                <label><input type="radio" name="source" value="social"> Social media</label><br>
+                <label><input type="radio" name="source" value="friend"> Friend</label><br>
+                <label><input type="radio" name="source" value="other"> Other</label><br><br>
+
+                <p>Which features do you use? (check all)</p>
+                <label><input type="checkbox" name="features[]" value="blog"> Blog</label><br>
+                <label><input type="checkbox" name="features[]" value="shop"> Shop</label><br>
+                <label><input type="checkbox" name="features[]" value="support"> Support</label><br><br>
+
+                <label for="survey-comments">Any suggestions?</label><br>
+                <textarea id="survey-comments" name="comments" rows="3"
+                    placeholder="Write suggestions..."></textarea><br><br>
+
+                <input type="submit" value="Submit Survey">
+            </fieldset>
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ---- 9. Subscription (Minimal / Inline) ---- -->
+    <section id="subscription-form">
+        <h2>Subscription (Inline)</h2>
+        <form action="/subscribe-inline" method="post" autocomplete="on">
+            <label for="sub-name">Name</label>
+            <input type="text" id="sub-name" name="name" placeholder="Your name"><br><br>
+
+            <label for="sub-email">Email</label>
+            <input type="email" id="sub-email" name="email" placeholder="you@example.com" required><br><br>
+
+            <label>
+                <input type="checkbox" name="agree" required> I agree to receive emails
+            </label><br><br>
+
+            <input type="submit" value="Join Now">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ---- 10. Reset Password / Password Reset Request Form ---- -->
+    <section id="reset-password">
+        <h2>Reset Password (Request)</h2>
+        <form action="/auth/password-reset" method="post" autocomplete="on">
+            <label for="rp-email">Enter your account email</label><br>
+            <input type="email" id="rp-email" name="email" placeholder="you@example.com" required><br><br>
+
+            <!-- optional hidden token or return URL -->
+            <input type="hidden" name="redirect" value="/password-reset-success">
+
+            <input type="submit" value="Send Reset Link">
+        </form>
+    </section>
+
+    <hr>
+
+    <p>— End of Part 1 (Basic Forms 1–10) —</p>
+
+</body>
+
+</html>

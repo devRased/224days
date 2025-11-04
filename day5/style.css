@@ -1,0 +1,15 @@
+.box {
+    width: 250px;
+    height: 150px;
+    background-color: lightblue;
+    color: #333;
+    padding: 20px;
+    border: 5px solid navy;
+    margin: 30px;
+    box-sizing: border-box;
+}
+
+.box {
+  width: 300px;
+  margin: 0 auto; /* centers horizontally */
+}

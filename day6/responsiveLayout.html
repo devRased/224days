@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Responsive Page</title>
+    <style>
+        /* Base styles (Mobile-first) */
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #f9fafb;
+            color: #1f2937;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        header {
+            background: #6366f1;
+            color: white;
+            padding: 15px 10px;
+            text-align: center;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        nav a {
+            margin: 5px 10px;
+            font-weight: 500;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 50px 20px;
+            background: #e0f2fe;
+        }
+
+        .hero h1 {
+            margin: 0 0 15px;
+            font-size: 1.8rem;
+        }
+
+        .hero p {
+            margin: 0;
+            font-size: 1rem;
+        }
+
+        /* Features Grid */
+        .features {
+            display: grid;
+            gap: 20px;
+            padding: 30px 10px;
+        }
+
+        .feature-card {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Footer */
+        footer {
+            background: #1f2937;
+            color: white;
+            text-align: center;
+            padding: 20px 10px;
+        }
+
+        /* vsm: 320px+ */
+        @media (min-width: 320px) {
+            .features {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* sm: 576px+ */
+        @media (min-width: 576px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+        }
+
+        /* md: 768px+ (Tablet Portrait) */
+        @media (min-width: 768px) {
+            nav a {
+                margin: 0 15px;
+            }
+
+            .features {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero {
+                padding: 70px 20px;
+            }
+        }
+
+        /* lg: 992px+ (Tablet Landscape / Small Laptop) */
+        @media (min-width: 992px) {
+            .features {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1.2rem;
+            }
+        }
+
+        /* xl: 1024px+ (Laptop / Desktop) */
+        @media (min-width: 1024px) {
+            nav {
+                max-width: 1100px;
+            }
+
+            .hero {
+                padding: 100px 20px;
+            }
+        }
+
+        /* 2xl: 1536px+ (Large Desktop) */
+        @media (min-width: 1536px) {
+            nav {
+                max-width: 1400px;
+            }
+
+            .hero h1 {
+                font-size: 3rem;
+            }
+
+            .hero p {
+                font-size: 1.3rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo"><strong>MySite</strong></div>
+            <div class="menu">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Services</a>
+                <a href="#">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Welcome to My Modern Page</h1>
+        <p>Responsive layout using vsm → 2xl breakpoints with CSS Grid & Flexbox</p>
+    </section>
+
+    <section class="features">
+        <div class="feature-card">Feature 1</div>
+        <div class="feature-card">Feature 2</div>
+        <div class="feature-card">Feature 3</div>
+        <div class="feature-card">Feature 4</div>
+        <div class="feature-card">Feature 5</div>
+        <div class="feature-card">Feature 6</div>
+    </section>
+
+    <footer>
+        &copy; 2025 MySite. All Rights Reserved.
+    </footer>
+
+</body>
+
+</html>

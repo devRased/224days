@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Justify Content Example</title>
+    <style>
+        body {
+            font-family: Poppins, sans-serif;
+            background: #f9fafb;
+            padding: 40px;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            background: #e2e8f0;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            padding: 20px;
+            height: 100px;
+        }
+
+        .item {
+            background: #6366f1;
+            color: white;
+            font-weight: 600;
+            text-align: center;
+            padding: 15px;
+            width: 80px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>justify-content: flex-start;</h2>
+    <div class="container" style="justify-content: flex-start;">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+    </div>
+
+    <h2>justify-content: center;</h2>
+    <div class="container" style="justify-content: center;">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+    </div>
+
+    <h2>justify-content: flex-end;</h2>
+    <div class="container" style="justify-content: flex-end;">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+    </div>
+
+    <h2>justify-content: space-between;</h2>
+    <div class="container" style="justify-content: space-between;">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+    </div>
+
+    <h2>justify-content: space-around;</h2>
+    <div class="container" style="justify-content: space-around;">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+    </div>
+
+    <h2>justify-content: space-evenly;</h2>
+    <div class="container" style="justify-content: space-evenly;">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+    </div>
+
+</body>
+
+</html>

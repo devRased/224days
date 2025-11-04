@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        /* ===== CSS Variables ===== */
+        :root {
+            --primary-color: #6366f1;
+            --secondary-color: #4f46e5;
+            --text-color: #111827;
+            --bg-color: #f0f4f8;
+            --card-bg: var(--primary-color);
+            --card-hover-scale: 1.08;
+            --card-hover-rotate: -3deg;
+            --card-hover-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            --card-radius: 15px;
+            --transition-speed: 0.5s;
+        }
+
+        /* ===== Reset ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Poppins, sans-serif;
+            background: var(--bg-color);
+            color: var(--text-color);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* ===== Hero Section ===== */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            height: 90vh;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 0 20px;
+            overflow: hidden;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            animation: slideFade 1s forwards;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+            opacity: 0;
+            animation: fadeIn 1.5s forwards 0.5s;
+        }
+
+        .hero button {
+            padding: 12px 28px;
+            border: none;
+            border-radius: var(--card-radius);
+            background: white;
+            color: var(--secondary-color);
+            font-weight: 600;
+            cursor: pointer;
+            animation: bounce 2s infinite 2s;
+            transition: background 0.3s, transform 0.3s;
+        }
+
+        .hero button:hover {
+            background: #e0e7ff;
+            transform: translateY(-5px);
+        }
+
+        /* ===== About Section ===== */
+        .about {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        /* ===== Portfolio Section ===== */
+        .portfolio {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 60px 20px;
+        }
+
+        .card {
+            width: 220px;
+            height: 300px;
+            border-radius: var(--card-radius);
+            background: var(--card-bg);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-end;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            transform: translateY(50px) scale(0.9);
+            animation: appear 0.6s forwards, floatCard 3s ease-in-out infinite;
+            transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+        }
+
+        .card img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            mix-blend-mode: multiply;
+            filter: grayscale(50%) brightness(110%) contrast(120%);
+            transition: all var(--transition-speed);
+        }
+
+        .card:hover {
+            animation: none;
+            transform: translateY(-10px) scale(var(--card-hover-scale)) rotate(var(--card-hover-rotate));
+            box-shadow: var(--card-hover-shadow);
+        }
+
+        .card:hover img {
+            filter: grayscale(0%) brightness(100%) contrast(100%);
+            mix-blend-mode: normal;
+            transform: scale(1.2) rotate(5deg);
+        }
+
+        .card h3 {
+            position: relative;
+            z-index: 1;
+            margin-bottom: 5px;
+        }
+
+        .card p {
+            position: relative;
+            z-index: 1;
+            font-size: 14px;
+        }
+
+        /* Contact Section */
+        .contact {
+            max-width: 600px;
+            margin: 60px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .contact h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .contact form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contact input,
+        .contact textarea {
+            padding: 10px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            font-size: 1rem;
+        }
+
+        .contact button {
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+            background: var(--primary-color);
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .contact button:hover {
+            background: var(--secondary-color);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #111827;
+            color: white;
+        }
+
+        /* Animations */
+        @keyframes slideFade {
+            0% {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+
+            100% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes bounce {
+
+            0%,
+            20%,
+            50%,
+            80%,
+            100% {
+                transform: translateY(0);
+            }
+
+            40% {
+                transform: translateY(-15px);
+            }
+
+            60% {
+                transform: translateY(-7px);
+            }
+        }
+
+        @keyframes appear {
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        @keyframes floatCard {
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width:768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .portfolio {
+                gap: 15px;
+            }
+
+            .card {
+                width: 180px;
+                height: 260px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Hi, I'm Rasedul</h1>
+        <p>Front-End Developer | Creative UI Designs | CSS Enthusiast</p>
+        <button>Contact Me</button>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <h2>About Me</h2>
+        <p>I'm a passionate front-end developer specializing in modern UI design, animations, and responsive layouts. I
+            love turning ideas into interactive and beautiful websites using HTML, CSS, and advanced techniques.</p>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio">
+        <div class="card">
+            <img src="https://picsum.photos/300/300?random=1" alt="Project 1">
+            <h3>Project 1</h3>
+            <p>Interactive UI</p>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/300/300?random=2" alt="Project 2">
+            <h3>Project 2</h3>
+            <p>CSS Animation</p>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/300/300?random=3" alt="Project 3">
+            <h3>Project 3</h3>
+            <p>Blend & Filter</p>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/300/300?random=4" alt="Project 4">
+            <h3>Project 4</h3>
+            <p>Flex & Grid</p>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/300/300?random=5" alt="Project 5">
+            <h3>Project 5</h3>
+            <p>Responsive Design</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2025 Rasedul Islam | All Rights Reserved
+    </footer>
+
+</body>
+
+</html>

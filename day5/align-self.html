@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Align Self Example</title>
+    <style>
+        body {
+            font-family: Poppins, sans-serif;
+            background: #f1f5f9;
+            padding: 40px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            /* parent alignment */
+            gap: 10px;
+            background: #e2e8f0;
+            border-radius: 8px;
+            margin-bottom: 40px;
+            height: 200px;
+            border: 2px dashed #6366f1;
+        }
+
+        .item {
+            background: #6366f1;
+            color: white;
+            font-weight: 600;
+            text-align: center;
+            padding: 10px;
+            width: 100px;
+            border-radius: 8px;
+        }
+
+        /* individual align-self examples */
+        .auto {
+            align-self: auto;
+            background: #6b7280;
+        }
+
+        .start {
+            align-self: flex-start;
+            background: #22c55e;
+        }
+
+        .center {
+            align-self: center;
+            background: #3b82f6;
+        }
+
+        .end {
+            align-self: flex-end;
+            background: #f43f5e;
+        }
+
+        .baseline {
+            align-self: baseline;
+            background: #f97316;
+            font-size: 20px;
+        }
+
+        .stretch {
+            align-self: stretch;
+            background: #a855f7;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>align-self: auto (default)</h2>
+    <div class="container">
+        <div class="item auto">auto</div>
+        <div class="item auto">auto</div>
+        <div class="item auto">auto</div>
+    </div>
+
+    <h2>align-self: flex-start</h2>
+    <div class="container">
+        <div class="item start">flex-start</div>
+        <div class="item auto">auto</div>
+        <div class="item auto">auto</div>
+    </div>
+
+    <h2>align-self: center</h2>
+    <div class="container">
+        <div class="item center">center</div>
+        <div class="item auto">auto</div>
+        <div class="item auto">auto</div>
+    </div>
+
+    <h2>align-self: flex-end</h2>
+    <div class="container">
+        <div class="item end">flex-end</div>
+        <div class="item auto">auto</div>
+        <div class="item auto">auto</div>
+    </div>
+
+    <h2>align-self: baseline</h2>
+    <div class="container">
+        <div class="item baseline">baseline</div>
+        <div class="item auto">auto</div>
+        <div class="item auto">auto</div>
+    </div>
+
+    <h2>align-self: stretch</h2>
+    <div class="container">
+        <div class="item stretch">stretch</div>
+        <div class="item auto">auto</div>
+        <div class="item auto">auto</div>
+    </div>
+
+</body>
+
+</html>

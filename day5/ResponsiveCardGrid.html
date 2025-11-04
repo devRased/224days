@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Card Layout</title>
+    <style>
+        body {
+            font-family: Poppins, sans-serif;
+            background: #f1f5f9;
+            margin: 0;
+            padding: 40px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #334155;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            /* wrap cards */
+            gap: 20px;
+            justify-content: center;
+            /* center horizontally */
+            align-content: flex-start;
+            /* top-align rows */
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 250px;
+            flex: 1 1 250px;
+            /* grow, shrink, basis */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            margin: 0 0 10px 0;
+            color: #1e40af;
+        }
+
+        .card p {
+            text-align: center;
+            font-size: 14px;
+            color: #475569;
+        }
+
+        .card button {
+            margin-top: auto;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            background: #3b82f6;
+            color: white;
+            cursor: pointer;
+        }
+
+        .card button:hover {
+            background: #2563eb;
+        }
+
+        @media(max-width: 600px) {
+            .card {
+                width: 100%;
+                flex-basis: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Responsive Flexbox Card Layout</h1>
+
+    <div class="container">
+        <div class="card">
+            <img src="https://via.placeholder.com/250x150" alt="Product 1">
+            <h3>Card 1</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <button>Learn More</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250x150" alt="Product 2">
+            <h3>Card 2</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <button>Learn More</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250x150" alt="Product 3">
+            <h3>Card 3</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <button>Learn More</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250x150" alt="Product 4">
+            <h3>Card 4</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <button>Learn More</button>
+        </div>
+    </div>
+
+</body>
+
+</html>

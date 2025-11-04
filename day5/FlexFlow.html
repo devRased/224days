@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Flow Example</title>
+    <style>
+        body {
+            font-family: Poppins, sans-serif;
+            background: #f1f5f9;
+            padding: 40px;
+        }
+
+        .container {
+            display: flex;
+            gap: 10px;
+            background: #e2e8f0;
+            border-radius: 8px;
+            margin-bottom: 40px;
+            min-height: 180px;
+            border: 2px dashed #6366f1;
+            padding: 10px;
+        }
+
+        .item {
+            background: #6366f1;
+            color: white;
+            font-weight: 600;
+            text-align: center;
+            padding: 10px;
+            width: 100px;
+            height: 60px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            margin-top: 40px;
+            color: #334155;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>flex-flow: row nowrap (default)</h2>
+    <div class="container" style="flex-flow: row nowrap;">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+        <div class="item">D</div>
+        <div class="item">E</div>
+        <div class="item">F</div>
+        <div class="item">G</div>
+        <div class="item">H</div>
+        <div class="item">I</div>
+    </div>
+
+    <h2>flex-flow: row wrap</h2>
+    <div class="container" style="flex-flow: row wrap;">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+        <div class="item">D</div>
+        <div class="item">E</div>
+        <div class="item">F</div>
+        <div class="item">G</div>
+        <div class="item">H</div>
+        <div class="item">I</div>
+    </div>
+
+    <h2>flex-flow: row wrap-reverse</h2>
+    <div class="container" style="flex-flow: row wrap-reverse;">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+        <div class="item">D</div>
+        <div class="item">E</div>
+        <div class="item">F</div>
+        <div class="item">G</div>
+        <div class="item">H</div>
+        <div class="item">I</div>
+    </div>
+
+    <h2>flex-flow: column wrap</h2>
+    <div class="container" style="flex-flow: column wrap; height: 400px;">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+        <div class="item">D</div>
+        <div class="item">E</div>
+        <div class="item">F</div>
+        <div class="item">G</div>
+        <div class="item">H</div>
+        <div class="item">I</div>
+    </div>
+
+    <h2>flex-flow: column wrap-reverse</h2>
+    <div class="container" style="flex-flow: column wrap-reverse; height: 400px;">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+        <div class="item">D</div>
+        <div class="item">E</div>
+        <div class="item">F</div>
+        <div class="item">G</div>
+        <div class="item">H</div>
+        <div class="item">I</div>
+    </div>
+
+</body>
+
+</html>

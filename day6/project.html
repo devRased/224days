@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Mini Project</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f3f4f6;
+        }
+
+        /* Navbar */
+        header {
+            background: #4f46e5;
+            color: white;
+            padding: 15px 20px;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .nav-links {
+            display: none;
+            flex-direction: column;
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .nav-links a {
+            padding: 10px 0;
+            color: white;
+            text-decoration: none;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .nav-toggle {
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero */
+        .hero {
+            background: #e0f2fe;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero h1 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1rem;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            background: #4f46e5;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #4338ca;
+        }
+
+        /* Features */
+        .features {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Footer */
+        footer {
+            background: #1f2937;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        /* Tablet & Desktop */
+        @media (min-width: 576px) {
+            .nav-links {
+                display: flex !important;
+                flex-direction: row;
+                width: auto;
+                margin-top: 0;
+            }
+
+            .nav-links a {
+                border: none;
+                padding: 0 15px;
+            }
+
+            .nav-toggle {
+                display: none;
+            }
+        }
+
+        @media(min-width: 768px) {
+            .hero h1 {
+                font-size: 3rem;
+            }
+
+            .hero p {
+                font-size: 1.2rem;
+            }
+
+            .features {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(min-width: 1024px) {
+            .features {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">MySite</div>
+            <div class="nav-toggle" onclick="toggleMenu()">☰</div>
+            <nav class="nav-links">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Services</a>
+                <a href="#">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Welcome to My Mini Project</h1>
+        <p>Fully responsive mobile-first layout</p>
+        <button class="btn">Get Started</button>
+    </section>
+
+    <section class="features">
+        <div class="feature-card">Feature 1</div>
+        <div class="feature-card">Feature 2</div>
+        <div class="feature-card">Feature 3</div>
+        <div class="feature-card">Feature 4</div>
+        <div class="feature-card">Feature 5</div>
+        <div class="feature-card">Feature 6</div>
+    </section>
+
+    <footer>
+        &copy; 2025 MySite. All rights reserved.
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const nav = document.querySelector('.nav-links');
+            nav.classList.toggle('active');
+            if (nav.classList.contains('active')) {
+                nav.style.display = 'flex';
+            } else {
+                nav.style.display = 'none';
+            }
+        }
+    </script>
+
+</body>
+
+</html>

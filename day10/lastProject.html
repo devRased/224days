@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Portfolio | Rasedul Islam</title>
+    <style>
+        /* ==========================
+      CSS Variables (Light/Dark Theme)
+  ========================== */
+        :root {
+            --bg-color: #f1f5f9;
+            --text-color: #111827;
+            --primary-color: rgba(255, 255, 255, 0.1);
+            --secondary-color: rgba(255, 255, 255, 0.2);
+            --shadow-color: rgba(0, 0, 0, 0.2);
+            --card-radius: 20px;
+            --transition-speed: 0.4s;
+            --accent-color: #4f46e5;
+        }
+
+        body.dark {
+            --bg-color: #111827;
+            --text-color: #f1f5f9;
+            --primary-color: rgba(255, 255, 255, 0.05);
+            --secondary-color: rgba(255, 255, 255, 0.1);
+            --shadow-color: rgba(0, 0, 0, 0.5);
+            --accent-color: #6366f1;
+        }
+
+        /* ==========================
+      Global Styles
+  ========================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Poppins, sans-serif;
+            background: var(--bg-color);
+            color: var(--text-color);
+            transition: background 0.4s, color 0.4s;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        /* ==========================
+      Header / Hero
+  ========================== */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background: transparent;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--accent-color);
+        }
+
+        .theme-toggle {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 10px;
+            background: var(--primary-color);
+            color: var(--text-color);
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .theme-toggle:hover {
+            background: var(--secondary-color);
+        }
+
+        .hero {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            height: 90vh;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+        }
+
+        .hero button {
+            padding: 12px 28px;
+            border: none;
+            border-radius: 15px;
+            background: var(--accent-color);
+            color: white;
+            font-weight: 600;
+            transition: transform 0.3s;
+        }
+
+        .hero button:hover {
+            transform: translateY(-5px);
+        }
+
+        /* ==========================
+      About
+  ========================== */
+        .about {
+            max-width: 900px;
+            margin: 60px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            line-height: 1.6;
+        }
+
+        /* ==========================
+      Portfolio Cards
+  ========================== */
+        .portfolio {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 60px 20px;
+        }
+
+        .card {
+            width: 250px;
+            height: 350px;
+            border-radius: var(--card-radius);
+            background: var(--primary-color);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            box-shadow: 0 8px 32px var(--shadow-color);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            color: white;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            transition: transform var(--transition-speed), box-shadow var(--transition-speed), background var(--transition-speed);
+        }
+
+        .card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.15));
+            pointer-events: none;
+            border-radius: var(--card-radius);
+        }
+
+        .card img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: var(--card-radius);
+            z-index: 0;
+            mix-blend-mode: overlay;
+            filter: brightness(0.8);
+            transition: all var(--transition-speed);
+        }
+
+        .card h3,
+        .card p {
+            position: relative;
+            z-index: 1;
+            margin: 5px 0;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+            background: var(--secondary-color);
+        }
+
+        .card:hover img {
+            filter: brightness(1);
+            transform: scale(1.1);
+        }
+
+        /* ==========================
+      Contact
+  ========================== */
+        .contact {
+            max-width: 600px;
+            margin: 60px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .contact h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .contact form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contact input,
+        .contact textarea {
+            padding: 10px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            font-size: 1rem;
+        }
+
+        .contact button {
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+            background: var(--accent-color);
+            color: white;
+            transition: 0.3s;
+        }
+
+        .contact button:hover {
+            background: #4f46e5;
+        }
+
+        /* ==========================
+      Footer
+  ========================== */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: var(--text-color);
+            color: var(--bg-color);
+        }
+
+        /* ==========================
+      Animations
+  ========================== */
+        @keyframes floatCard {
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+
+        .card {
+            animation: floatCard 3s ease-in-out infinite;
+        }
+
+        /* ==========================
+      Responsive
+  ========================== */
+        @media(max-width:768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .portfolio {
+                gap: 15px;
+            }
+
+            .card {
+                width: 200px;
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Rasedul</div>
+        <button class="theme-toggle">Toggle Light/Dark</button>
+    </header>
+
+    <section class="hero">
+        <h1>Hi, I'm Rasedul</h1>
+        <p>Front-End Developer | CSS Enthusiast | UI Designer</p>
+        <button>Contact Me</button>
+    </section>
+
+    <section class="about">
+        <h2>About Me</h2>
+        <p>I build responsive and interactive websites with modern CSS techniques including Flexbox, Grid, Animations,
+            Glassmorphism, and Dark/Light themes.</p>
+    </section>
+
+    <section class="portfolio">
+        <div class="card">
+            <img src="https://picsum.photos/300/300?random=31" alt="">
+            <h3>Project Alpha</h3>
+            <p>Glassmorphism + Hover</p>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/300/300?random=32" alt="">
+            <h3>Project Beta</h3>
+            <p>Blend + Filter Effects</p>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/300/300?random=33" alt="">
+            <h3>Project Gamma</h3>
+            <p>Animation + Transform</p>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/300/300?random=34" alt="">
+            <h3>Project Delta</h3>
+            <p>Responsive Layout</p>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/300/300?random=35" alt="">
+            <h3>Project Epsilon</h3>
+            <p>Interactive UI</p>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        &copy; 2025 Rasedul Islam | All Rights Reserved
+    </footer>
+
+    <script>
+        // Light/Dark Theme Toggle
+        const toggle = document.querySelector('.theme-toggle');
+        toggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark');
+        });
+    </script>
+
+</body>
+
+</html>

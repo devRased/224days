@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Direction Comparison</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f4f6;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .section {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            width: 40%;
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .section h2 {
+            text-align: center;
+            color: #374151;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            flex: 1;
+            display: flex;
+            border: 2px dashed #9ca3af;
+            border-radius: 10px;
+            padding: 10px;
+            gap: 10px;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .horizontal {
+            flex-direction: row;
+        }
+
+        .vertical {
+            flex-direction: column;
+        }
+
+        .box {
+            background: #6366f1;
+            color: white;
+            text-align: center;
+            flex: 1;
+            padding: 25px 0;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .box:hover {
+            background: #4338ca;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Horizontal Layout -->
+    <div class="section">
+        <h2>Horizontal Layout (row)</h2>
+        <div class="container horizontal">
+            <div class="box">Box 1</div>
+            <div class="box">Box 2</div>
+            <div class="box">Box 3</div>
+        </div>
+    </div>
+
+    <!-- Vertical Layout -->
+    <div class="section">
+        <h2>Vertical Layout (column)</h2>
+        <div class="container vertical">
+            <div class="box">Box 1</div>
+            <div class="box">Box 2</div>
+            <div class="box">Box 3</div>
+        </div>
+    </div>
+
+</body>
+
+</html>

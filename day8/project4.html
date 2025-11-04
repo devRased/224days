@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Overlapping Business Card</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .card {
+      position: relative;
+      width: 340px;
+      height: 200px;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+      background: linear-gradient(135deg, #3b82f6, #2563eb);
+      color: white;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.05);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      width: 150%;
+      height: 150%;
+      background: rgba(255, 255, 255, 0.15);
+      top: -40%;
+      left: -20%;
+      transform: rotate(15deg);
+      z-index: 1;
+    }
+
+    .card-content {
+      position: relative;
+      z-index: 2;
+      padding: 25px;
+    }
+
+    .card-content h2 {
+      margin: 0;
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+
+    .card-content p {
+      font-size: 0.95rem;
+      color: #e2e8f0;
+      margin-top: 8px;
+    }
+
+    .contact {
+      position: absolute;
+      bottom: 15px;
+      left: 25px;
+      right: 25px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      opacity: 0.85;
+    }
+
+    .circle {
+      position: absolute;
+      top: -40px;
+      right: -40px;
+      width: 120px;
+      height: 120px;
+      background: #60a5fa;
+      border-radius: 50%;
+      z-index: 0;
+      opacity: 0.4;
+    }
+
+    .circle2 {
+      position: absolute;
+      bottom: -50px;
+      left: -40px;
+      width: 100px;
+      height: 100px;
+      background: #93c5fd;
+      border-radius: 50%;
+      z-index: 0;
+      opacity: 0.3;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="circle"></div>
+    <div class="circle2"></div>
+    <div class="card-content">
+      <h2>Md Rasedul Islam</h2>
+      <p>Frontend Developer</p>
+      <div class="contact">
+        <span>📞 +880 1234 567 890</span>
+        <span>✉️ rasedul@example.com</span>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
