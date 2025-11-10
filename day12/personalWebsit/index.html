@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ===========================
+         🔰 BASIC META
+    ============================ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- ===========================
+         🔒 CACHE & SECURITY CONTROL
+    ============================ -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+
+    <!-- ===========================
+         📄 SEO META TAGS
+    ============================ -->
+    <title>Md Rasedul Islam | Front-End Developer Portfolio</title>
+    <meta name="description"
+        content="Personal website of Md Rasedul Islam — Front-End Web Developer skilled in HTML, CSS, and JavaScript. Explore my projects, skills, and contact information.">
+    <meta name="keywords" content="Md Rasedul Islam, Web Developer, HTML, CSS, JavaScript, Portfolio, Front-End">
+    <meta name="author" content="Md Rasedul Islam">
+
+    <!-- ===========================
+         🌐 SOCIAL MEDIA (Open Graph + Twitter)
+    ============================ -->
+    <!-- Open Graph -->
+    <meta property="og:title" content="Md Rasedul Islam | Front-End Developer">
+    <meta property="og:description" content="Check out my personal portfolio — projects, skills, and contact info.">
+    <meta property="og:image" content="assets/images/og-image.jpg">
+    <meta property="og:url" content="https://yourwebsite.com">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Md Rasedul Islam | Portfolio">
+    <meta name="twitter:description" content="Front-End Developer specializing in clean and responsive design.">
+    <meta name="twitter:image" content="assets/images/twitter-image.jpg">
+
+    <!-- ===========================
+         🧭 FAVICON & MANIFEST
+    ============================ -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="manifest" href="manifest.json">
+
+    <!-- ===========================
+         🎨 STYLESHEETS
+    ============================ -->
+    <!-- Normalize CSS (Optional) -->
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"> -->
+
+    <!-- Bootstrap (Optional) -->
+    <!-- <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"> -->
+
+    <!-- Main Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- ===========================
+         🪶 FONTS & ICONS (OPTIONAL)
+    ============================ -->
+    <!-- Google Font: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+
+
+<body>
+
+    <!-- ===== HEADER / NAVBAR ===== -->
+    <header>
+        <nav class="container nav">
+            <a href="#" class="logo">Rased<span>ul</span></a>
+
+            <!-- Hamburger for mobile -->
+            <div class="menu-toggle" id="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- This is a Hero section of this website -->
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h2>Hi, I'm <span id="typed-name"></span></h2>
+                <p class="typed-text">Full Stack <span id="typed-text"></span></p>
+                <p>A passionate Front-End & Backend Developer focused on crafting clean, creative, and user-friendly web
+                    experiences.</p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">View Projects</a>
+                    <a href="#contact" class="btn secondary">Hire Me</a>
+                </div>
+                <!-- <a href="#projects" class="btn">View My Work</a> -->
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?w=500&auto=format&fit=crop"
+                    alt="Md Rasedul Islam working">
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>I'm a self-taught web developer who loves bringing ideas to life through design and code. I specialize in
+                HTML, CSS, and JavaScript, and I’m currently learning advanced front-end frameworks and backend
+                technologies to become a full-stack developer.</p>
+            <a href="about.html" class="btn secondary">Read More</a>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2>My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">HTML5</div>
+                <div class="skill-card">CSS3</div>
+                <div class="skill-card">JavaScript</div>
+                <div class="skill-card">Bootstrap</div>
+                <div class="skill-card">Tailwind CSS</div>
+                <div class="skill-card">Git & GitHub</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <img src="https://picsum.photos/600/400?random=1" alt="Project 1">
+                    <h3>Portfolio Website</h3>
+                    <p>Responsive personal website built using HTML, CSS & JavaScript.</p>
+                </div>
+                <div class="project-card">
+                    <img src="https://picsum.photos/600/400?random=2" alt="Project 2">
+                    <h3>Landing Page</h3>
+                    <p>Clean and modern landing page for a fictional product.</p>
+                </div>
+                <div class="project-card">
+                    <img src="https://picsum.photos/600/400?random=3" alt="Project 3">
+                    <h3>Blog Layout</h3>
+                    <p>Fully responsive blog layout designed with CSS grid and flexbox.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ACHIEVEMENTS ===== -->
+
+    <section class="achievements" id="achievements">
+        <div class="container">
+            <h2>Achievements & Milestones</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <h3>100+ Projects Completed</h3>
+                    <p>Successfully developed and delivered a wide range of web projects for clients.</p>
+                </div>
+                <div class="achievement-card">
+                    <h3>5+ Years Learning Journey</h3>
+                    <p>Consistent growth in modern web technologies and best practices.</p>
+                </div>
+                <div class="achievement-card">
+                    <h3>Community Mentor</h3>
+                    <p>Helping new learners start their web development journey online.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== BLOG PREVIEW ===== -->
+    <section class="blog" id="blog">
+        <div class="container">
+            <h2>Latest Blog Posts</h2>
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <img src="https://picsum.photos/600/400?random=4" alt="Blog 1">
+                    <h3>Mastering Flexbox & Grid</h3>
+                    <p>Learn how to build responsive layouts faster using CSS Flexbox and Grid system.</p>
+                    <a href="blog.html" class="btn">Read More</a>
+                </div>
+                <div class="blog-card">
+                    <img src="https://picsum.photos/600/400?random=5" alt="Blog 2">
+                    <h3>Top 5 VS Code Extensions</h3>
+                    <p>Boost your web development workflow with these must-have VS Code extensions.</p>
+                    <a href="blog.html" class="btn">Read More</a>
+                </div>
+                <div class="blog-card">
+                    <img src="https://picsum.photos/600/400?random=6" alt="Blog 3">
+                    <h3>Why Learn JavaScript in 2025</h3>
+                    <p>JavaScript is everywhere. Here’s why it’s still the best language to learn today.</p>
+                    <a href="blog.html" class="btn">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2>What People Say</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p>“Rasedul’s attention to detail and clean code made our project a huge success. Highly
+                        recommended!”</p>
+                    <h4>— Client A</h4>
+                </div>
+                <div class="testimonial-card">
+                    <p>“Professional, responsive, and creative! I loved working with him on my landing page.”</p>
+                    <h4>— Client B</h4>
+                </div>
+                <div class="testimonial-card">
+                    <p>“His passion for web design is evident in every project. Great communication throughout.”</p>
+                    <h4>— Client C</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Let’s Work Together</h2>
+            <p>Interested in collaborating or have a project in mind? Feel free to reach out!</p>
+            <a href="contact.html" class="btn">Contact Me</a>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <p>© 2025 Md Rasedul Islam. All rights reserved.</p>
+            <div class="socials">
+                <a href="#">Facebook</a> |
+                <a href="#">LinkedIn</a> |
+                <a href="#">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
