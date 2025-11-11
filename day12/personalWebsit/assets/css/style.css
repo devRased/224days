@@ -253,6 +253,7 @@ header {
   text-align: center;
 }
 
+/* ===== ABOUT SECTION UNDERLINE ANIMATION (CENTERED) ===== */
 .about h2 {
   font-size: 2.4rem;
   color: var(--card);
@@ -260,17 +261,22 @@ header {
   position: relative;
   display: inline-block;
 }
-
 .about h2::after {
   content: "";
   position: absolute;
-  bottom: -8px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 60px;
+  left: 50%;                /* center থেকে start */
+  bottom: -8px;             /* heading নিচে gap */
+  width: 0%;                /* start width 0 */
   height: 3px;
   background-color: var(--card);
-  border-radius: 2px;
+  border-radius: var(--radius);
+  transform: translateX(-50%); /* center alignment */
+  transition: width 1.2s ease-in-out;
+}
+
+/* Hover effect: underline grows from center */
+.about h2:hover::after {
+  width: 100%;
 }
 
 .about p {
@@ -293,11 +299,52 @@ header {
   transition: all 0.3s ease;
 }
 
+
+/* Button with rotating border */
+.about .btn.secondary {
+  position: relative;
+  display: inline-block;
+  padding: 12px 28px;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--accent);
+  background-color: var(--card);
+  border-radius: 8px;
+  overflow: hidden;
+  z-index: 1;
+}
 .about .btn.secondary:hover {
   background: var(--card);
   color: var(--accent);
   transform: translateY(-3px);
+  
+}
+
+/* Optional hover effect */
+.about .btn.secondary:hover {
+  color: var(--card);
+  background-color: var(--accent);
+  transition: all 0.3s ease;
   box-shadow: 0 6px 15px var(--shadow);
+}
+
+.about .btn.secondary::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  border: 2px solid var(--card);
+  border-radius: 50%;
+  transform: rotate(0deg);
+  z-index: -1;
+  animation: rotate-border 2s linear infinite;
+}
+
+@keyframes rotate-border {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
 }
 
 
@@ -374,66 +421,4 @@ header {
 }
 
 
-/* ===== ABOUT SECTION UNDERLINE ANIMATION (CENTERED) ===== */
-.about h2 {
-  position: relative;
-  display: inline-block;
-  margin-bottom: 20px;
-}
 
-.about h2::after {
-  content: "";
-  position: absolute;
-  left: 50%;                /* center থেকে start */
-  bottom: -8px;             /* heading নিচে gap */
-  width: 0%;                /* start width 0 */
-  height: 3px;
-  background-color: var(--card);
-  border-radius: var(--radius);
-  transform: translateX(-50%); /* center alignment */
-  transition: width 1.2s ease-in-out;
-}
-
-/* Hover effect: underline grows from center */
-.about h2:hover::after {
-  width: 100%;
-}
-/* Button with rotating border */
-.about .btn.secondary {
-  position: relative;
-  display: inline-block;
-  padding: 12px 28px;
-  font-weight: 600;
-  text-decoration: none;
-  color: var(--accent);
-  background-color: var(--card);
-  border-radius: 8px;
-  overflow: hidden;
-  z-index: 1;
-}
-
-.about .btn.secondary::before {
-  content: "";
-  position: absolute;
-  top: -50%;
-  left: -50%;
-  width: 200%;
-  height: 200%;
-  border: 2px solid var(--card);
-  border-radius: 50%;
-  transform: rotate(0deg);
-  z-index: -1;
-  animation: rotate-border 2s linear infinite;
-}
-
-@keyframes rotate-border {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
-}
-
-/* Optional hover effect */
-.about .btn.secondary:hover {
-  color: var(--card);
-  background-color: var(--accent);
-  transition: all 0.3s ease;
-}
