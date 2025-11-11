@@ -431,6 +431,128 @@ header {
   overflow: hidden;
 }
 
+/* ===== PROJECTS SECTION ===== */
+.projects {
+  background-color: var(--accent); /* main background */
+  color: var(--card); /* text color white */
+  padding: 80px 0;
+}
+
+.projects h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: var(--card);
+  position: relative;
+}
+
+/* underline animation under heading */
+.projects h2::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 3px;
+  background-color: var(--card);
+  margin: 10px auto 0;
+  border-radius: 2px;
+  transition: width 0.5s ease;
+}
+
+.projects h2:hover::after {
+  width: 80px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 0 20px;
+}
+
+.project-card {
+  position: relative;
+  background-color: var(--card);
+  color: var(--text);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 6px 20px var(--shadow);
+  transition: transform 0.4s ease, box-shadow 0.4s ease, background-color 0.4s ease;
+  cursor: pointer;
+}
+
+.project-card img {
+  width: 100%;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+/* Gradient overlay on hover */
+.project-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(12,48,73,0.2), rgba(12,48,73,0.5));
+  opacity: 0;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  border-radius: var(--radius);
+  pointer-events: none;
+  transform: scale(0.95);
+}
+
+.project-card:hover::after {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.project-card h3,
+.project-card p {
+  position: relative;
+  z-index: 2;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.project-card h3 {
+  font-size: 1.4rem;
+  margin: 15px;
+  color: var(--text);
+}
+
+.project-card p {
+  font-size: 1rem;
+  margin: 0 15px 15px;
+  color: var(--muted);
+}
+
+/* Hover Effects */
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px var(--shadow);
+  background-color: #0c3049; /* dark accent */
+}
+
+.project-card:hover h3,
+.project-card:hover p {
+  color: var(--card);
+}
+
+.project-card:hover img {
+  transform: scale(1.07);
+}
+
+/* Button-like feel on entire card (optional) */
+.project-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius);
+  transition: box-shadow 0.3s ease;
+}
+
+.project-card:hover::before {
+  box-shadow: 0 0 0 2px var(--card);
+}
+
+
 
 
 
@@ -482,6 +604,14 @@ header {
   }
   .skills h2 {
     font-size: 2rem;
+  }
+
+  .projects h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+  }
+  .project-grid {
+    gap: 20px;
   }
 }
 
