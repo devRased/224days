@@ -125,3 +125,67 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 
+// set year
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// IntersectionObserver reveal
+(function () {
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('show');
+        e.target.classList.add('reveal');
+        // fill skill bars when visible
+        if (e.target.querySelectorAll) {
+          const fills = e.target.querySelectorAll('.fill');
+          fills.forEach(f => {
+            const val = f.getAttribute('data-fill') || f.dataset.fill;
+            if (val) f.style.width = val;
+          });
+        }
+        // stat counters
+        const nums = e.target.querySelectorAll('.stat-num');
+        nums.forEach(n => {
+          if (!n.dataset.counted) {
+            animateCount(n, +n.getAttribute('data-target') || 0);
+            n.dataset.counted = 'true';
+          }
+        });
+      }
+    });
+  }, { threshold: 0.2 });
+  document.querySelectorAll('.reveal, .timeline-item, .side-card, .about-hero .reveal').forEach(el => obs.observe(el));
+  // ensure skills area observed too
+  document.querySelectorAll('.skill .fill').forEach(f => {
+    // parent that should be observed already; but if not, watch the nearest container
+    let parent = f.closest('.side-card') || f.closest('.skills-list') || f;
+    obs.observe(parent);
+  });
+})();
+
+
+//For About Page
+// stat counter
+function animateCount(el, target) {
+  let start = 0;
+  const duration = 1400;
+  const stepTime = Math.max(20, Math.floor(duration / target));
+  let current = start;
+  const inc = Math.ceil(target / (duration / stepTime));
+  const timer = setInterval(() => {
+    current += inc;
+    if (current >= target) {
+      el.textContent = target + (el.dataset.suffix || '');
+      clearInterval(timer);
+    } else {
+      el.textContent = current;
+    }
+  }, stepTime);
+}
+
+// Menu highlight for nav (simple)
+document.querySelectorAll('.nav-links a').forEach(a => {
+  if (location.pathname.endsWith(a.getAttribute('href')) || location.pathname.split('/').pop() === a.getAttribute('href')) {
+    a.classList.add('active');
+  }
+})

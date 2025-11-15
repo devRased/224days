@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ===========================
+         BASIC META
+    ============================ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- CACHE CONTROL -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+
+    <!-- SEO -->
+    <title>About Me | Md Rasedul Islam</title>
+    <meta name="description"
+        content="Personal website of Md Rasedul Islam — Front-End Web Developer skilled in HTML, CSS, and JavaScript. Explore my projects, skills, and contact information.">
+    <meta name="keywords" content="Md Rasedul Islam, Web Developer, HTML, CSS, JavaScript, Portfolio, Front-End">
+    <meta name="author" content="Md Rasedul Islam">
+
+    <!-- SOCIAL PREVIEW -->
+    <meta property="og:title" content="Md Rasedul Islam | Front-End Developer">
+    <meta property="og:description" content="Check out my personal portfolio — projects, skills, and contact info.">
+    <meta property="og:image" content="assets/images/og-image.jpg">
+    <meta property="og:url" content="https://yourwebsite.com">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Md Rasedul Islam | Portfolio">
+    <meta name="twitter:description" content="Front-End Developer specializing in clean and responsive design.">
+    <meta name="twitter:image" content="assets/images/twitter-image.jpg">
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="manifest" href="manifest.json">
+
+    <!-- STYLES -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- ICONS -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!-- ===========================
+            HEADER / NAVBAR
+    ============================ -->
+    <header>
+        <nav class="container nav">
+            <a href="#" class="logo">Rased<span>ul</span></a>
+
+            <!-- Mobile Toggle -->
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open Menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <!-- Navigation -->
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="#about" class="active">About</a></li>
+                <li><a href="index.html#skills">Skills</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="index.html#achievements">Achievements</a></li>
+                <li><a href="index.html#blog">Blog</a></li>
+                <li><a href="index.html#testimonials">Testimonials</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ===========================
+                 HERO SECTION
+        ============================ -->
+        <section class="about-hero container">
+            <div class="about-grid">
+
+                <!-- Photo -->
+                <div class="about-photo reveal">
+                    <img src="https://picsum.photos/seed/rasedul/600/600" alt="Md Rasedul Islam">
+                </div>
+
+                <!-- Info -->
+                <div class="about-info reveal">
+                    <h1>Hi, I'm <span>Md Rasedul Islam</span></h1>
+                    <p class="lead">
+                        Front-End Developer focused on building clean, accessible and responsive websites using
+                        HTML, CSS and JavaScript. I enjoy turning ideas into interactive, user-friendly experiences.
+                    </p>
+
+                    <div class="badges">
+                        <span class="badge">Frontend</span>
+                        <span class="badge">UI/UX</span>
+                        <span class="badge">Performance</span>
+                        <span class="badge">Freelancer</span>
+                    </div>
+
+                    <div class="cta-row">
+                        <a class="btn" href="#contact">Hire Me</a>
+                        <a class="btn secondary" href="assets/pdf/resume.pdf" target="_blank">Download CV</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===========================
+                 TIMELINE + SIDEBAR
+        ============================ -->
+        <section class="two-col container">
+
+            <!-- LEFT CONTENT -->
+            <div class="left-col">
+
+                <div class="timeline-wrap">
+                    <h2 class="reveal">My Journey</h2>
+
+                    <div class="timeline">
+
+                        <div class="timeline-item reveal">
+                            <h4>2019 — Getting Started</h4>
+                            <p>Learned HTML & CSS, built my first static portfolio and small experimental sites.</p>
+                        </div>
+
+                        <div class="timeline-item reveal">
+                            <h4>2021 — Freelancing</h4>
+                            <p>Started freelancing, building landing pages, business websites and UI fixes.</p>
+                        </div>
+
+                        <div class="timeline-item reveal">
+                            <h4>2023 — Advanced Frontend</h4>
+                            <p>Focused more on JS, responsive patterns, animations and performance.</p>
+                        </div>
+
+                        <div class="timeline-item reveal">
+                            <h4>2025 — Continuous Growth</h4>
+                            <p>Working on complex UI projects, backend basics, open-source contributions.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EDUCATION -->
+                <h2 class="reveal" style="margin-top:32px">Education & Certificates</h2>
+                <div class="edu-grid reveal">
+
+                    <div class="edu-item">
+                        <strong>B.Sc. (Computer Science)</strong> — Local University (2016–2020)
+                        <p class="sub">Relevant coursework: Web Dev, Data Structures</p>
+                    </div>
+
+                    <div class="edu-item">
+                        <strong>Front-End Certificate</strong> — Online Bootcamp (2022)
+                        <p class="sub">Focus: Responsive Design & JavaScript</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- RIGHT SIDEBAR -->
+            <aside class="sidebar">
+
+                <div class="side-card reveal">
+                    <h3>Skills Overview</h3>
+
+                    <div class="skills-list">
+                        <!-- Skill -->
+                        <div class="skill">
+                            <span class="name">HTML5</span>
+                            <div class="bar">
+                                <div class="fill" data-fill="95%"></div>
+                            </div>
+                            <small>95%</small>
+                        </div>
+
+                        <div class="skill">
+                            <span class="name">CSS3</span>
+                            <div class="bar">
+                                <div class="fill" data-fill="92%"></div>
+                            </div>
+                            <small>92%</small>
+                        </div>
+
+                        <div class="skill">
+                            <span class="name">JavaScript</span>
+                            <div class="bar">
+                                <div class="fill" data-fill="82%"></div>
+                            </div>
+                            <small>82%</small>
+                        </div>
+
+                        <div class="skill">
+                            <span class="name">Tailwind</span>
+                            <div class="bar">
+                                <div class="fill" data-fill="78%"></div>
+                            </div>
+                            <small>78%</small>
+                        </div>
+
+                        <div class="skill">
+                            <span class="name">Git</span>
+                            <div class="bar">
+                                <div class="fill" data-fill="88%"></div>
+                            </div>
+                            <small>88%</small>
+                        </div>
+                    </div>
+
+                    <!-- Stats -->
+                    <div class="stats">
+                        <div class="stat">
+                            <h3 class="stat-num" data-target="120">0</h3>
+                            <p>Projects</p>
+                        </div>
+
+                        <div class="stat">
+                            <h3 class="stat-num" data-target="5">0</h3>
+                            <p>Years Learning</p>
+                        </div>
+
+                        <div class="stat">
+                            <h3 class="stat-num" data-target="300">0</h3>
+                            <p>Hours Coding / Week</p>
+                        </div>
+                    </div>
+
+                    <!-- Mini Projects -->
+                    <div class="mini-projects">
+                        <div class="proj-card">
+                            <img src="https://picsum.photos/seed/p1/800/600" alt="">
+                            <div class="meta">
+                                <h4>Portfolio Website</h4>
+                                <p>Responsive and modern personal site.</p>
+                            </div>
+                        </div>
+
+                        <div class="proj-card">
+                            <img src="https://picsum.photos/seed/p2/800/600" alt="">
+                            <div class="meta">
+                                <h4>Landing Page</h4>
+                                <p>Product landing with animations.</p>
+                            </div>
+                        </div>
+
+                        <div class="proj-card">
+                            <img src="https://picsum.photos/seed/p3/800/600" alt="">
+                            <div class="meta">
+                                <h4>Blog Layout</h4>
+                                <p>Content-first blog template.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </aside>
+        </section>
+
+        <!-- ===========================
+                 INTERESTS
+        ============================ -->
+        <section class="container reveal">
+            <h2>Interests & Hobbies</h2>
+            <p class="subtitle">
+                I love UI experiments, reading about product design and mentoring newcomers in web development.
+                Outside of coding I enjoy photography, cycling and exploring new ideas every week.
+            </p>
+
+            <div class="interests">
+                <span class="interest">UI Experiments</span>
+                <span class="interest">Photography</span>
+                <span class="interest">Open Source</span>
+                <span class="interest">Cycling</span>
+                <span class="interest">Reading</span>
+            </div>
+        </section>
+
+        <!-- ===========================
+                 CTA
+        ============================ -->
+        <section class="about-cta reveal">
+            <div class="container">
+                <h2>Let’s build something great together</h2>
+                <p class="subtitle">
+                    If you have a project idea or want to collaborate — I’m always open to meaningful work and
+                    long-term partnerships.
+                </p>
+
+                <a class="btn" href="contact.html">Contact Me</a>
+            </div>
+        </section>
+
+        <!-- ===========================
+                 FOOTER
+        ============================ -->
+        <footer class="site-footer">
+            <div class="container">
+                © <span id="year"></span> Md Rasedul Islam · All rights reserved.
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- SCRIPT -->
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>
