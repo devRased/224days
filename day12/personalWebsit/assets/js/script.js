@@ -189,3 +189,11 @@ document.querySelectorAll('.nav-links a').forEach(a => {
     a.classList.add('active');
   }
 })
+
+document.addEventListener("DOMContentLoaded", () => {
+  // simple reveal animation
+  const box = document.querySelector(".notfound-container");
+  setTimeout(() => {
+    box.classList.add("show");
+  }, 200);
+});
