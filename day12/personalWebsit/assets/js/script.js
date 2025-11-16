@@ -197,3 +197,6 @@ document.addEventListener("DOMContentLoaded", () => {
     box.classList.add("show");
   }, 200);
 });
+
+
+// Blog page start from here

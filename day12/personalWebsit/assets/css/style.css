@@ -901,19 +901,7 @@ footer .socials a:hover {
 ========================== */
 
 /* =============== ABOUT HERO =============== */
- :root{
-    --accent: #0c3049;        /* main accent */
-    --accent-2: #133f5a;
-    --offwhite: #fbfcfd;
-    --card: #ffffff;
-    --text: #0f172a;
-    --muted: #6b7280;
-    --shadow: rgba(12,48,73,0.12);
-    --radius: 12px;
-    --radius-sm: 8px;
-    --glass: rgba(255,255,255,0.06);
-    --max-width: 1150px;
-  }
+
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   body{
@@ -1253,6 +1241,8 @@ footer .socials a:hover {
     }
 }
 
+
+/* Blog Page start from here */
 
 
 

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Md Rasedul Islam</title>
+    <link rel="stylesheet" href="assets/css/blog.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- HEADER / NAV -->
+    <header>
+        <nav class="container nav">
+            <a href="index.html" class="logo">Rased<span>ul</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="container blog-main">
+
+        <!-- BLOG HERO -->
+        <section class="blog-hero">
+            <h1>My Blog</h1>
+            <p>Latest articles, tutorials, and insights on web development and front-end technologies.</p>
+        </section>
+
+        <!-- GRID + SIDEBAR -->
+        <section class="grid-wrap">
+
+            <!-- POSTS GRID -->
+            <section class="posts">
+                <h2>Featured Posts</h2>
+                <div class="posts-grid">
+                    <div class="post-card">
+                        <img src="https://picsum.photos/600/400?random=1" alt="Post 1">
+                        <div class="post-body">
+                            <h3>Building Responsive Layouts</h3>
+                            <p class="excerpt">Learn how to create responsive layouts that work on any device.</p>
+                            <a href="post.html" class="read-more">Read More</a>
+                        </div>
+                    </div>
+                    <div class="post-card">
+                        <img src="https://picsum.photos/600/400?random=2" alt="Post 2">
+                        <div class="post-body">
+                            <h3>Mastering CSS Grid</h3>
+                            <p class="excerpt">A complete guide to CSS Grid for modern web layouts.</p>
+                            <a href="post.html" class="read-more">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="posts">
+                <h2>Recent Posts</h2>
+                <div class="posts-grid">
+                    <div class="post-card">
+                        <img src="https://picsum.photos/600/400?random=3" alt="Post 3">
+                        <div class="post-body">
+                            <h3>JavaScript ES6 Features</h3>
+                            <p class="excerpt">Learn the most useful ES6 features for cleaner JavaScript code.</p>
+                            <a href="post.html" class="read-more">Read More</a>
+                        </div>
+                    </div>
+                    <div class="post-card">
+                        <img src="https://picsum.photos/600/400?random=4" alt="Post 4">
+                        <div class="post-body">
+                            <h3>CSS Animations Made Easy</h3>
+                            <p class="excerpt">Step-by-step guide to adding smooth animations to your website.</p>
+                            <a href="post.html" class="read-more">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="posts">
+                <h2>Most Viewed Posts</h2>
+                <div class="posts-grid">
+                    <div class="post-card">
+                        <img src="https://picsum.photos/600/400?random=5" alt="Post 5">
+                        <div class="post-body">
+                            <h3>Front-End Best Practices</h3>
+                            <p class="excerpt">Essential tips and practices for modern front-end developers.</p>
+                            <a href="post.html" class="read-more">Read More</a>
+                        </div>
+                    </div>
+                    <div class="post-card">
+                        <img src="https://picsum.photos/600/400?random=6" alt="Post 6">
+                        <div class="post-body">
+                            <h3>Tailwind CSS in Action</h3>
+                            <p class="excerpt">Learn how to build fast and responsive UI with Tailwind CSS.</p>
+                            <a href="post.html" class="read-more">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SIDEBAR -->
+            <aside class="sidebar">
+                <div class="side-card">
+                    <h3>Recent Posts</h3>
+                    <ul class="recent-list">
+                        <li><a href="post.html">Building Responsive Layouts</a></li>
+                        <li><a href="post.html">Mastering CSS Grid</a></li>
+                        <li><a href="post.html">JavaScript ES6 Features</a></li>
+                        <li><a href="post.html">CSS Animations Made Easy</a></li>
+                    </ul>
+                </div>
+
+                <div class="side-card">
+                    <h3>Tags</h3>
+                    <div class="tag-cloud">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Frontend</span>
+                        <span class="tag">Tailwind</span>
+                    </div>
+                </div>
+            </aside>
+
+        </section>
+
+        <!-- PAGINATION -->
+        <nav class="pagination-wrap">
+            <button class="page-btn">&laquo; Prev</button>
+            <div class="pages">
+                <span class="page-number active">1</span>
+                <span class="page-number">2</span>
+                <span class="page-number">3</span>
+            </div>
+            <button class="page-btn">Next &raquo;</button>
+        </nav>
+
+    </main>
+
+</body>
+
+</html>
