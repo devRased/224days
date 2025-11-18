@@ -1,0 +1,136 @@
+
+
+এখন বলো—
+👉 Next step কোনটা চাও ?
+
+    Home Page full design ?
+
+        Blog page design ?
+
+            Single post auto - load system ?
+
+                All pages one - by - one design ?
+
+
+Header (components/header.html) — navbar, logo, search icon, mobile menu
+
+Hero (components/hero.html) — homepage hero / featured area
+
+Post Card (components/post-card.html) — blog listing card
+
+Sidebar (components/sidebar.html) — categories, recent posts, newsletter box
+
+Footer (components/footer.html)
+
+Newsletter Box (components/newsletter.html) — standalone (sidebar/footer reuseable)
+
+Author Card (components/author-card.html) — author bio block
+
+Pagination (components/pagination.html)
+
+Breadcrumbs (components/breadcrumbs.html)
+
+Back-to-top + Mobile Nav script (assets/js/ui.js)
+
+দারুণ!
+**Prefix: `tech-`** → এটা Tech Blog-এর জন্য একদম perfect, clean এবং professional দেখাবে।
+
+এখন আমরা পুরো প্রোজেক্টে সব component এই prefix দিয়েই বানাবো।
+
+---
+
+# ✅ **Global Component Naming System (using `tech-`)**
+
+এখন থেকে সব class naming হবে এই ফরম্যাটে:
+
+```
+tech-[component]
+tech-[component]-[element]
+tech-[component]--[modifier]  (optional)
+```
+
+---
+
+# 🔥 Component Categories (Before page design)
+
+প্রথমে আমরা ১৫টি পেজ বানানোর আগে **reusable components** বানাবো:
+
+## ⭐ ১) Navigation Components
+
+* `tech-header`
+* `tech-navbar`
+* `tech-navbar-logo`
+* `tech-navbar-menu`
+* `tech-navbar-item`
+* `tech-navbar-link`
+* `tech-mobile-menu`
+
+## ⭐ ২) Hero / Banner Components
+
+* `tech-hero`
+* `tech-hero-title`
+* `tech-hero-subtitle`
+* `tech-hero-btn`
+
+## ⭐ ৩) Blog Card Components
+
+* `tech-card`
+* `tech-card-img`
+* `tech-card-content`
+* `tech-card-title`
+* `tech-card-meta`
+* `tech-card-category`
+* `tech-card-readmore`
+
+## ⭐ ৪) Sidebar Components
+
+* `tech-sidebar`
+* `tech-sidebar-section`
+* `tech-sidebar-title`
+* `tech-sidebar-list`
+* `tech-sidebar-item`
+
+## ⭐ ৫) Category Components
+
+* `tech-category-tag`
+* `tech-category-card`
+
+## ⭐ ৬) Buttons + Global Components
+
+* `tech-btn`
+* `tech-btn-primary`
+* `tech-btn-outline`
+
+## ⭐ ৭) Newsletter Components
+
+* `tech-newsletter`
+* `tech-newsletter-input`
+* `tech-newsletter-btn`
+
+## ⭐ ৮) Author Components
+
+* `tech-author`
+* `tech-author-img`
+* `tech-author-info`
+* `tech-author-name`
+
+## ⭐ ৯) Footer Components
+
+* `tech-footer`
+* `tech-footer-section`
+* `tech-footer-links`
+* `tech-footer-title`
+
+---
+
+# 📌 Next Step: Component বানানো শুরু
+
+এখন তুমি কোন component আগে বানাতে চাও?
+
+1. **Header + Navbar**
+2. **Hero Section**
+3. **Blog Card**
+4. **Newsletter Box**
+5. **Footer**
+
+👉 শুধু নাম্বার লিখে দাও, আমি full HTML + CSS (Normal CSS) দিয়ে দিব।

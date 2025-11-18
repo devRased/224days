@@ -1,0 +1,356 @@
+/* ---------- base ---------- */
+:root {
+  --primary: #2563eb;
+  --muted: #6b7280;
+  --dark: #0f172a;
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --radius: 10px;
+  --container: 1100px;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+  background: var(--bg);
+  color: var(--dark);
+  line-height: 1.6;
+}
+.container {
+  width: 90%;
+  max-width: var(--container);
+  margin: 0 auto;
+}
+
+/* ---------- header ---------- */
+.site-header {
+  background: var(--card);
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+}
+.logo {
+  font-weight: 700;
+  font-size: 20px;
+  color: var(--dark);
+  text-decoration: none;
+}
+.logo span {
+  color: var(--primary);
+}
+
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+.main-nav a {
+  text-decoration: none;
+  color: var(--dark);
+  padding: 6px 8px;
+}
+.main-nav a:hover {
+  color: var(--primary);
+}
+
+.header-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.search-btn,
+.nav-toggle {
+  background: transparent;
+  border: 0;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* mobile nav */
+.mobile-nav {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: none;
+  align-items: flex-start;
+  padding: 30px;
+}
+.mobile-nav.open {
+  display: flex;
+}
+.mobile-nav ul {
+  background: var(--card);
+  padding: 16px;
+  border-radius: 8px;
+  list-style: none;
+  width: 100%;
+  max-width: 320px;
+}
+.mobile-nav a {
+  display: block;
+  padding: 12px 8px;
+  text-decoration: none;
+  color: var(--dark);
+}
+
+/* search overlay */
+.search-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  align-items: center;
+  justify-content: center;
+  z-index: 1200;
+}
+.search-overlay.visible {
+  display: flex;
+}
+.search-box {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 700px;
+  display: flex;
+  gap: 8px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
+
+/* ---------- hero ---------- */
+.hero {
+  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+  padding: 40px 0;
+}
+.hero .container {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  justify-content: space-between;
+}
+.hero .hero-text {
+  max-width: 680px;
+}
+.hero h1 {
+  font-size: 34px;
+  margin: 0 0 12px;
+}
+.hero p {
+  color: var(--muted);
+  margin: 0 0 18px;
+}
+
+/* ---------- post card ---------- */
+.post-card {
+  background: var(--card);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  gap: 16px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.04);
+}
+.post-thumb img {
+  width: 220px;
+  height: 140px;
+  object-fit: cover;
+  display: block;
+}
+.post-card-body {
+  padding: 14px;
+  flex: 1;
+}
+.post-meta {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+.post-title {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+.post-excerpt {
+  margin: 0 0 12px;
+  color: var(--muted);
+}
+.post-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.post-card .category {
+  background: #eef2ff;
+  color: var(--primary);
+  padding: 6px 10px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+/* ---------- sidebar ---------- */
+.sidebar {
+  display: block;
+  gap: 16px;
+}
+.widget {
+  background: var(--card);
+  padding: 14px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+.widget h4 {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+.widget ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.widget ul li {
+  padding: 8px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+.widget input[type="search"],
+.widget input[type="email"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #e6edf3;
+  border-radius: 6px;
+}
+
+/* ---------- author-card ---------- */
+.author-card {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  background: var(--card);
+  padding: 12px;
+  border-radius: 10px;
+}
+.author-card img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* ---------- pagination ---------- */
+.pagination {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin: 18px 0;
+}
+.pagination a {
+  padding: 8px 12px;
+  background: var(--card);
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--dark);
+}
+
+/* ---------- footer ---------- */
+.site-footer {
+  margin-top: 40px;
+  padding: 30px 0 18px;
+  background: var(--card);
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr 200px 220px;
+  gap: 20px;
+  align-items: start;
+}
+.footer-bottom {
+  border-top: 1px solid #eef2f6;
+  margin-top: 18px;
+  padding-top: 14px;
+  text-align: center;
+}
+
+/* ---------- back to top ---------- */
+.back-to-top {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: var(--primary);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transform: translateY(12px);
+  opacity: 0;
+  transition: all 0.25s;
+}
+.back-to-top.visible {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* ---------- responsive ---------- */
+@media (max-width: 900px) {
+  .hero .container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .post-card {
+    flex-direction: column;
+  }
+  .post-thumb img {
+    width: 100%;
+    height: 220px;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .main-nav {
+    display: none;
+  }
+  .nav-toggle {
+    display: inline-block;
+  }
+}
+@media (min-width: 901px) {
+  .nav-toggle {
+    display: none;
+    background: #0854f8 ;
+  }
+}
+
+
+Primary: #2563eb (blue)
+
+Dark: #0f172a
+
+Light: #f8fafc
+
+Gray: #475569

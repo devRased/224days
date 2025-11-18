@@ -1,0 +1,10 @@
+.tech-search-result {
+    padding: 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+.tech-search-result a {
+    color: #2563eb;
+    font-weight: 600;
+    text-decoration: none;
+}
+
